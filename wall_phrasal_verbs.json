@@ -412,6 +412,12 @@
             "meaning": "manage to see or hear something unclear",
             "example": "It's so far away that I can hardly make it out.",
             "cls": "kyle_20261110"
+          },
+          {
+            "verb": "figure out",
+            "meaning": "work out, determine (averiguar)",
+            "example": "We need to figure out what's wrong with the computer.",
+            "cls": "kyle_20261116"
           }
         ]
       },
@@ -642,6 +648,70 @@
             "cls": "kyle_20261112"
           }
         ]
+      },
+      {
+        "concept": "Inventing",
+        "es": "idear, inventar",
+        "icon": "💡",
+        "note": "the <b>up</b> implies invention",
+        "verbs": [
+          {
+            "verb": "think up",
+            "meaning": "invent through thought",
+            "example": "How did he think that up? Someone had to think it up.",
+            "cls": "kyle_20261116"
+          },
+          {
+            "verb": "dream up",
+            "meaning": "invent, as if dreaming",
+            "example": "He dreamed it up.",
+            "cls": "kyle_20261116"
+          },
+          {
+            "verb": "come up with",
+            "meaning": "idear (an idea, a solution)",
+            "example": "We need to come up with a solution.",
+            "cls": "kyle_20261116"
+          },
+          {
+            "verb": "make up",
+            "meaning": "inventarse (a story, an excuse, a lie)",
+            "example": "He made up a story.",
+            "cls": "kyle_20261116"
+          }
+        ]
+      },
+      {
+        "concept": "Making peace & compensating",
+        "es": "hacer las paces · compensar",
+        "icon": "🤝",
+        "verbs": [
+          {
+            "verb": "make up",
+            "meaning": "make peace after a fight",
+            "example": "We got into a fight, but we made up.",
+            "cls": "kyle_20261116"
+          },
+          {
+            "verb": "make it up to someone",
+            "meaning": "compensate someone",
+            "example": "You lent me your computer and I broke it. I'll make it up to you.",
+            "cls": "kyle_20261116"
+          }
+        ]
+      },
+      {
+        "concept": "Being composed of",
+        "es": "estar compuesto por",
+        "icon": "🧩",
+        "verbs": [
+          {
+            "verb": "be made up of",
+            "meaning": "consist of",
+            "example": "The committee is made up of three people.",
+            "cls": "kyle_20261116"
+          }
+        ]
       }
     ]
   },
@@ -705,6 +775,45 @@
             "cls": "kyle_20261027"
           }
         ]
+      },
+      {
+        "concept": "Cancelling",
+        "es": "anular, cancelar",
+        "icon": "🚫",
+        "verbs": [
+          {
+            "verb": "call off",
+            "meaning": "cancel (a meeting, an event)",
+            "example": "The meeting was called off because of me.",
+            "cls": "kyle_20261116"
+          }
+        ]
+      },
+      {
+        "concept": "Going bad",
+        "es": "estropearse (food)",
+        "icon": "🥛",
+        "verbs": [
+          {
+            "verb": "go off",
+            "meaning": "go bad, spoil",
+            "example": "Ugh, the milk has gone off.",
+            "cls": "kyle_20261124"
+          }
+        ]
+      },
+      {
+        "concept": "Raffling",
+        "es": "rifar",
+        "icon": "🎟️",
+        "verbs": [
+          {
+            "verb": "raffle off",
+            "meaning": "give away as a raffle prize",
+            "example": "To raise money, you can raffle something off.",
+            "cls": "kyle_20261126"
+          }
+        ]
       }
     ]
   },
@@ -752,6 +861,24 @@
             "meaning": "see the difference between two similar things",
             "example": "I can tell Coke and Pepsi apart.",
             "cls": "kyle_20261110"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "particle": "for",
+    "concepts": [
+      {
+        "concept": "Representing",
+        "es": "significar (siglas)",
+        "icon": "🔤",
+        "verbs": [
+          {
+            "verb": "stand for",
+            "meaning": "mean (acronyms)",
+            "example": "What does GOAT stand for? — The Greatest Of All Time.",
+            "cls": "kyle_20261124"
           }
         ]
       }
