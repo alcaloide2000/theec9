@@ -4,7 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
 <title>English with Kyle — Mind Map</title>
-<script src="https://cdn.jsdelivr.net/npm/markmap-autoloader@0.14"></script>
+<!-- markmap is bundled in static/vendor/ so the mind map also works offline; the CDN is a fallback -->
+<script>window.markmap={autoLoader:{baseJs:[{type:'script',data:{src:'vendor/d3@6.7.0.js'}},{type:'script',data:{src:'vendor/markmap-lib-view@0.14.4.js'}}],onReady:function(){window.__mmWrap&&window.__mmWrap()}}};</script>
+<script src="vendor/markmap-autoloader@0.14.4.js" onerror="delete window.markmap.autoLoader.baseJs;var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/markmap-autoloader@0.14.4';document.head.appendChild(s)"></script>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { height: 100%; overflow: hidden; }
@@ -2278,6 +2280,7 @@ markmap:
     M.__wrapped = true;
     return true;
   }
+  window.__mmWrap = tryWrap;  // also called from autoLoader.onReady, before the map is drawn
   if (!tryWrap()) {
     const t = setInterval(function () { if (tryWrap()) clearInterval(t); }, 5);
   }

@@ -309,6 +309,10 @@ M.create = function (...args) {
 };
 ```
 
+**Offline libraries:** markmap is bundled in `static/vendor/` (`markmap-autoloader@0.14.4.js`, `d3@6.7.0.js`, `markmap-lib-view@0.14.4.js`, the exact files the autoloader would otherwise fetch from jsDelivr), so the mind map works with no internet when the app runs locally. A `window.markmap.autoLoader` config in the page head points `baseJs` at those files; if the local autoloader fails to load (e.g. the root-level copy, which has no `vendor/` next to it), its `onerror` falls back to the CDN. The config's `onReady` calls `window.__mmWrap` (PART 1's `tryWrap`), because local files load so fast that the 5 ms polling interval alone missed `Markmap.create` and `__mmInstance` stayed unset (this was already happening with the CDN).
+
+**Running offline on Juan's PC:** `C:\Users\Usuario\Desktop\The gym.bat` (outside the repo) runs `class_test.py` on port 8502 and opens `http://localhost:8502`. Everything works offline except the Poppins web font (falls back to a system font). New classes reach the PC with `git pull`.
+
 **Sync requirement:** After every edit to `mindmap_kyle.html`, run `cp mindmap_kyle.html static/mindmap_kyle.html` and commit both files.
 
 ## Deployment
