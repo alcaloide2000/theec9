@@ -32720,5 +32720,132 @@
         ]
       }
     ]
+  },
+  {
+    "id": "natural_20261120",
+    "title": "Natural English",
+    "date": "2026-11-20",
+    "topic": "Talking About Habits and Behaviour: Tend To, Prone To, Can't Help, Find Myself, Second Nature",
+    "teacher": "natural",
+    "sections": [
+      {
+        "title": "1. Learn It Orally",
+        "expanded": false,
+        "content": "Julia learned **80% of her English orally** and only 20% in writing, even after studying English Philology. Spelling isn't the priority (computers help with it), but no machine can speak for you, so practise speaking out loud.\n\nThis class: natural ways to talk about our **habits, tendencies and behaviour**, a very common topic in conversation.\n\n**Useful vocabulary:**\n- **to postpone** → retrasar, aplazar (*I had to postpone the beginning of the class*).\n- **bear in mind that…** → ten en cuenta que…\n- **everything is connected** → todo está conectado."
+      },
+      {
+        "title": "2. Tend To & Be Prone To",
+        "expanded": false,
+        "content": "- **I tend to + infinitive** → tiendo a: *I tend to overthink · I tend to sleep a lot · I tend to get distracted when I'm tired.* Very common and natural.\n- **I'm prone to** → soy propenso a, with a **noun** or a verb in **-ing**: *I'm prone to headaches · I'm prone to falling asleep when I'm watching a movie.* It sounds more technical, like a self-diagnosis of something chronic.\n\n### Ask why\n| Statement | Question |\n|---|---|\n| I tend to get distracted when I'm tired. | Why do you tend to get distracted when you're tired? |\n| I'm prone to overthinking things. | Why are you prone to overthinking things? |\n| She tends to cry when she's nervous. | Why does she tend to cry when she's nervous? |\n| My mom is prone to ear infections. | Why is your mom prone to ear infections? |\n| The football player is prone to injuries. | Why is the football player prone to injuries? |\n| I tend to make more mistakes in the evening. | Why do you tend to make more mistakes in the evening? |"
+      },
+      {
+        "title": "3. I Can't Help + -ing & I Find Myself + -ing",
+        "expanded": false,
+        "content": "- **I can't help + -ing** → no puedo evitar: *I can't help eating chocolate.* Remember Elvis: ***I can't help falling in love with you.*** **I can't help it** → no lo puedo evitar. *I can't avoid…* is grammatically fine, but not natural. *I can't help **but** + verb* also exists, but you don't need it.\n- **I find myself + -ing** → me encuentro (haciendo algo sin querer), usually a negative habit you do almost unconsciously: *I find myself eating when I'm not hungry · I find myself eating junk food.*\n\n### Drill: both ways\n| Action | I can't help… | I find myself… |\n|---|---|---|\n| laugh when I'm nervous | I can't help laughing when I'm nervous. | I find myself laughing when I'm nervous. |\n| check my phone first thing in the morning | I can't help checking my phone first thing in the morning. | I find myself checking my phone first thing in the morning. |\n| leave everything until the last minute | I can't help leaving everything until the last minute. | I find myself leaving everything until the last minute. |\n| go to bed late at the weekend | I can't help going to bed late at the weekend. | I find myself going to bed late at the weekend. |\n\n**Notes:**\n- **check your phone** (✗ ~~look at the phone~~) → mirar el móvil.\n- **first thing in the morning** → a primera hora de la mañana: *I drink water first thing in the morning.*\n- **junk food** → comida basura · **fast food** → comida rápida."
+      },
+      {
+        "title": "4. Idioms: Second Nature, A Creature of Habit, Old Habits Die Hard",
+        "expanded": false,
+        "content": "| Idiom | Meaning |\n|---|---|\n| **to be second nature (to someone)** | something so habitual you do it automatically: *Teaching English is second nature to me · Cooking has become second nature to me.* |\n| **a creature of habit** | un animal de costumbres, someone who loves routine and doesn't like change: *My father is a creature of habit.* |\n| **old habits die hard** | las viejas costumbres cuestan de quitar: *He's been smoking all his life and doesn't want to quit at 77 — old habits die hard.* |\n\n### Ask me\n- *Has doing exercise become second nature to you? — Yes, it has.*\n- *Is your father a creature of habit? — Yes, definitely.*\n- *Do you agree that old habits die hard? — Yeah, I agree.*"
+      }
+    ],
+    "tests": [
+      {
+        "title": "Test · Talking About Habits",
+        "key": "natural_20261120_habits",
+        "qs": [
+          {
+            "q": "'Tiendo a pensar demasiado.' →",
+            "opts": [
+              "I tend to overthink.",
+              "I tend overthinking.",
+              "I'm tend to overthink.",
+              "I tend for overthinking."
+            ],
+            "ans": "I tend to overthink."
+          },
+          {
+            "q": "'Soy propenso a los dolores de cabeza.' →",
+            "opts": [
+              "I'm prone to headaches.",
+              "I prone to headaches.",
+              "I'm prone of headaches.",
+              "I tend headaches."
+            ],
+            "ans": "I'm prone to headaches."
+          },
+          {
+            "q": "Ask why: 'She tends to cry when she's nervous.' →",
+            "opts": [
+              "Why she tends to cry when she's nervous?",
+              "Why does she tend to cry when she's nervous?",
+              "Why does she tends to cry when she's nervous?",
+              "Why do she tend to cry when she's nervous?"
+            ],
+            "ans": "Why does she tend to cry when she's nervous?"
+          },
+          {
+            "q": "'No puedo evitar reírme cuando estoy nervioso.' (most natural) →",
+            "opts": [
+              "I can't avoid to laugh when I'm nervous.",
+              "I can't help laughing when I'm nervous.",
+              "I can't help to laugh when I'm nervous.",
+              "I can't stop me laughing when I'm nervous."
+            ],
+            "ans": "I can't help laughing when I'm nervous."
+          },
+          {
+            "q": "'Me encuentro comiendo cuando no tengo hambre.' →",
+            "opts": [
+              "I find me eating when I'm not hungry.",
+              "I find myself eating when I'm not hungry.",
+              "I find myself to eat when I'm not hungry.",
+              "I meet myself eating when I'm not hungry."
+            ],
+            "ans": "I find myself eating when I'm not hungry."
+          },
+          {
+            "q": "'Miro el móvil a primera hora de la mañana.' →",
+            "opts": [
+              "I look at my phone at first hour of the morning.",
+              "I check my phone first thing in the morning.",
+              "I see my phone the first in the morning.",
+              "I check my phone at the first time of morning."
+            ],
+            "ans": "I check my phone first thing in the morning."
+          },
+          {
+            "q": "Something you do automatically, without thinking, is…",
+            "opts": [
+              "second nature",
+              "first nature",
+              "a creature of habit",
+              "old nature"
+            ],
+            "ans": "second nature"
+          },
+          {
+            "q": "'Soy un animal de costumbres.' →",
+            "opts": [
+              "I'm an animal of customs.",
+              "I'm a creature of habit.",
+              "I'm a habit animal.",
+              "I'm a creature of customs."
+            ],
+            "ans": "I'm a creature of habit."
+          },
+          {
+            "q": "'Las viejas costumbres cuestan de quitar.' →",
+            "opts": [
+              "Old habits never disappear.",
+              "Old habits die hard.",
+              "Old customs die slowly.",
+              "Old habits are hard to die."
+            ],
+            "ans": "Old habits die hard."
+          }
+        ]
+      }
+    ]
   }
 ]
