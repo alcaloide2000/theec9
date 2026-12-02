@@ -4,12 +4,30 @@ import random
 import re
 import streamlit as st
 import json
+import os
 import pathlib
+import urllib.parse
 from PIL import Image
 
 BASE_PATH = pathlib.Path(__file__).parent
 LOGO_ON_NAVY = BASE_PATH / "assets/EC logo in blue with white.png"
 LOGO_ON_LIGHT = BASE_PATH / "assets/eclogo.png"
+
+# On Render, media (mp3s, images) is loaded from the jsDelivr CDN, pinned to the deployed
+# commit, instead of being base64-embedded in the page. Embedding re-sent ~40 MB of audio
+# through Render on every rerun and used up the free bandwidth. Render sets
+# RENDER_GIT_COMMIT; locally (offline use) it's unset and media stays embedded.
+_CDN_COMMIT = os.environ.get("RENDER_GIT_COMMIT")
+_CDN_BASE = f"https://cdn.jsdelivr.net/gh/alcaloide2000/theec9@{_CDN_COMMIT}/" if _CDN_COMMIT else None
+
+
+def _media_src(path, mime):
+    """URL (CDN on Render) or data: URI (local) for a repo file, for use in src=/url()."""
+    path = pathlib.Path(path)
+    if _CDN_BASE:
+        rel = path.resolve().relative_to(BASE_PATH.resolve()).as_posix()
+        return _CDN_BASE + urllib.parse.quote(rel)
+    return f"data:{mime};base64," + base64.b64encode(path.read_bytes()).decode()
 
 st.set_page_config(
     page_title="The gym",
@@ -132,8 +150,7 @@ WALL_PATH = BASE_PATH / "wall_phrasal_verbs.json"
 
 
 def _render_hotspot_image(img_path, hotspots):
-    with open(img_path, "rb") as f:
-        b64 = base64.b64encode(f.read()).decode()
+    img_src = _media_src(img_path, "image/jpeg")
     html = f"""<style>
 *{{box-sizing:border-box;margin:0;padding:0;}}
 body{{background:transparent;font-family:sans-serif;overflow:hidden;}}
@@ -152,7 +169,7 @@ body{{background:transparent;font-family:sans-serif;overflow:hidden;}}
 }}
 .hs:hover .tt{{visibility:visible;opacity:1;}}
 </style>
-<div id="wrap"><img id="img" src="data:image/jpeg;base64,{b64}"></div>
+<div id="wrap"><img id="img" src="{img_src}"></div>
 <script>
 var HS={json.dumps(hotspots)};
 var img=document.getElementById('img');
@@ -185,8 +202,7 @@ def _inject_tab_avatars(pic_paths):
         if pic is None:
             continue
         mime = "image/png" if str(pic).lower().endswith(".png") else "image/jpeg"
-        with open(pic, "rb") as f:
-            b64 = base64.b64encode(f.read()).decode()
+        src = _media_src(pic, mime)
         css_rules.append(f"""
 [data-testid="stTab"]:nth-child({i})::after {{
     content: '';
@@ -194,7 +210,7 @@ def _inject_tab_avatars(pic_paths):
     width: 26px;
     height: 26px;
     border-radius: 50%;
-    background-image: url('data:{mime};base64,{b64}');
+    background-image: url('{src}');
     background-size: cover;
     background-position: center;
     margin-left: 8px;
@@ -284,8 +300,7 @@ def _render_agility_item(item):
 def _render_agility_section_synced(sec, title="Agility Accelerator", blur_labels=()):
     """Karaoke-sync player. Items whose `secondary` is in `blur_labels` stay blurred
     until they start playing or are clicked (used by Reported Speech practice mode)."""
-    with open(BASE_PATH / sec["audio"], "rb") as f:
-        b64 = base64.b64encode(f.read()).decode()
+    audio_src = _media_src(BASE_PATH / sec["audio"], "audio/mpeg")
 
     timings = sec["timings"]
     rows_html = []
@@ -318,8 +333,8 @@ audio{{width:100%;}}
 .blur.shown{{filter:none;user-select:auto;}}
 </style>
 <p>🔊 <b>{html.escape(title)}.</b> Click Play</p>
-<audio id="aud" controls>
-  <source src="data:audio/mpeg;base64,{b64}" type="audio/mpeg">
+<audio id="aud" controls preload="none">
+  <source src="{audio_src}" type="audio/mpeg">
 </audio>
 <div id="sentences">{"".join(rows_html)}</div>
 <script>
@@ -1067,10 +1082,10 @@ else:
         _render_teacher_tab(brain_buffet_classes, "sel_brain_buffet")
 
 # Footer logo: on a white chip because eclogo.png's black lettering vanishes in dark mode.
-_footer_logo = base64.b64encode(LOGO_ON_LIGHT.read_bytes()).decode()
+_footer_logo = _media_src(LOGO_ON_LIGHT, "image/png")
 st.html(
     '<div style="text-align:center;margin:3rem 0 1rem 0;padding-top:1.5rem;border-top:1px solid rgba(128,128,128,.25)">'
     '<a href="https://theenglishcollective.com/programs/" target="_blank" rel="noopener">'
-    f'<img src="data:image/png;base64,{_footer_logo}" alt="The English Collective" '
+    f'<img src="{_footer_logo}" alt="The English Collective" '
     'style="height:56px;max-width:80%;box-sizing:content-box;background:#fff;padding:8px 14px;border-radius:10px"></a></div>'
 )
