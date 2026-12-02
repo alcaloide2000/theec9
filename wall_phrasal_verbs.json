@@ -134,6 +134,20 @@
             "cls": "kyle_20260922"
           }
         ]
+      },
+      {
+        "concept": "Filling gaps",
+        "es": "rellenar (un hueco)",
+        "icon": "✏️",
+        "note": "fill <b>in</b> one blank · fill <b>out</b> the whole form",
+        "verbs": [
+          {
+            "verb": "fill in",
+            "meaning": "write the missing information in a blank",
+            "example": "Fill in your name and the date.",
+            "cls": "kyle_20261201"
+          }
+        ]
       }
     ]
   },
@@ -431,6 +445,19 @@
             "meaning": "make a feature stand out; reveal",
             "example": "Your new hairstyle really brings out your cheekbones.",
             "cls": "kyle_20261112"
+          }
+        ]
+      },
+      {
+        "concept": "Completing",
+        "es": "rellenar entero",
+        "icon": "📝",
+        "verbs": [
+          {
+            "verb": "fill out",
+            "meaning": "complete a whole form",
+            "example": "Have you filled out the form?",
+            "cls": "kyle_20261201"
           }
         ]
       }
