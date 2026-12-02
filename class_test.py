@@ -229,11 +229,18 @@ def _inject_tab_avatars(pic_paths):
     st.markdown(f"<style>{''.join(css_rules)}</style>", unsafe_allow_html=True)
 
 
+@st.cache_data(show_spinner=False)
+def _read_json_cached(path, mtime):
+    """Parse a JSON file once per server process instead of on every rerun."""
+    with open(path, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
 def _load_class_cache():
     if not CACHE_PATH.exists():
         return []
-    with open(CACHE_PATH, "r", encoding="utf-8") as f:
-        return json.load(f)
+    # mtime is part of the cache key, so an edited/pulled file is re-read without a restart.
+    return _read_json_cached(str(CACHE_PATH), CACHE_PATH.stat().st_mtime)
 
 
 def _scroll_to_anchor(text):
@@ -704,8 +711,8 @@ def _md_bold_to_html(text):
 def _load_phrasal_wall():
     if not WALL_PATH.exists():
         return []
-    with open(WALL_PATH, "r", encoding="utf-8") as f:
-        return json.load(f)
+    # mtime is part of the cache key, so an edited/pulled file is re-read without a restart.
+    return _read_json_cached(str(WALL_PATH), WALL_PATH.stat().st_mtime)
 
 
 _WALL_COLORS = {"in": "#2e86de", "into": "#8e44ad", "out": "#e67e22", "up": "#27ae60",
