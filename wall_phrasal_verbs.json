@@ -183,6 +183,12 @@
             "meaning": "enter by force / to steal",
             "example": "Has your house ever been broken into?",
             "cls": "kyle_20260922"
+          },
+          {
+            "verb": "rush into",
+            "meaning": "enter in a hurry",
+            "example": "They're rushing into the store to get a bargain.",
+            "cls": "kyle_20261203"
           }
         ]
       },
@@ -747,7 +753,7 @@
     "concepts": [
       {
         "concept": "Returning",
-        "es": "devolver",
+        "es": "devolver · volver",
         "icon": "↩️",
         "note": "you pay <b>back</b> the <i>person</i>, you pay <b>off</b> the <i>debt</i>",
         "verbs": [
@@ -756,6 +762,18 @@
             "meaning": "return money to the person who lent it",
             "example": "If someone lends you money, you pay them back.",
             "cls": "kyle_20261013"
+          },
+          {
+            "verb": "come back",
+            "meaning": "return towards the person you are talking to (here)",
+            "example": "I'm on the plane. I'm coming back to Spain.",
+            "cls": "kyle_20261203"
+          },
+          {
+            "verb": "go back",
+            "meaning": "return to a place away from the person you are talking to (there)",
+            "example": "Oh, I'm on the plane. I'm going back to Spain.",
+            "cls": "kyle_20261203"
           }
         ]
       }
