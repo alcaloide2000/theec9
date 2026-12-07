@@ -1,0 +1,1046 @@
+[
+  {
+    "cls": "brain_buffet_20261203",
+    "date": "2026-12-03",
+    "topic": "The Psychology of Buying Things",
+    "icon": "🛒",
+    "context": "Right after Black Friday and Cyber Monday, Giovanna asked what kind of shopper we are and why we buy things we don't need, and showed the tricks shops use to make us spend.",
+    "situations": [
+      {
+        "icon": "🛍️",
+        "title": "Black Friday sales",
+        "context": "Some shops raise their prices in early November and lower them back to normal on Black Friday. Those are fake bargains.",
+        "phrases": [
+          {
+            "en": "Cyber Week",
+            "es": "Black Friday + Cyber Monday, all week long"
+          },
+          {
+            "en": "out of stock / sold out",
+            "es": "agotado"
+          },
+          {
+            "en": "to abide by the rule",
+            "es": "cumplir la norma"
+          },
+          {
+            "en": "fake bargains",
+            "es": "ofertas falsas"
+          }
+        ]
+      },
+      {
+        "icon": "📋",
+        "title": "What kind of shopper are you?",
+        "context": "Three profiles: which one are you?",
+        "phrases": [
+          {
+            "en": "the planner: sticks to the list",
+            "es": "se ciñe a la lista"
+          },
+          {
+            "en": "the bargain hunter: rarely pays full price",
+            "es": "casi nunca paga el precio completo"
+          },
+          {
+            "en": "the impulse buyer: if they love it, they buy it",
+            "es": "el comprador impulsivo"
+          },
+          {
+            "en": "a compulsive shopper",
+            "es": "un comprador compulsivo"
+          },
+          {
+            "en": "I'm not into buying things without a purpose.",
+            "es": "no me va comprar sin un motivo"
+          }
+        ]
+      },
+      {
+        "icon": "☕",
+        "title": "Bargain or rip-off?",
+        "context": "Twelve euros for a coffee? Somewhere between a bargain and a rip-off is getting your money's worth: it wasn't cheap, but you use it every day.",
+        "phrases": [
+          {
+            "en": "It was a bargain.",
+            "es": "fue una ganga"
+          },
+          {
+            "en": "What a rip-off!",
+            "es": "¡qué timo!"
+          },
+          {
+            "en": "to get your money's worth",
+            "es": "amortizarlo"
+          },
+          {
+            "en": "They were trying to rip you off.",
+            "es": "te querían timar"
+          },
+          {
+            "en": "a scam",
+            "es": "una estafa"
+          }
+        ]
+      },
+      {
+        "icon": "🧥",
+        "title": "Treating yourself",
+        "context": "You only needed socks, but you came home with six other things… and regretted it the next day.",
+        "phrases": [
+          {
+            "en": "I splurged on a new coat.",
+            "es": "me di el capricho"
+          },
+          {
+            "en": "Every now and then, I splurge on something expensive.",
+            "es": "de vez en cuando"
+          },
+          {
+            "en": "I got carried away during the sale.",
+            "es": "me dejé llevar"
+          },
+          {
+            "en": "I had buyer's remorse the next day.",
+            "es": "me arrepentí de la compra"
+          }
+        ]
+      },
+      {
+        "icon": "⏳",
+        "title": "Shop tricks",
+        "context": "Shops play with our minds: a countdown timer, \"only two left!\", a crossed-out price, or what influencers are buying.",
+        "phrases": [
+          {
+            "en": "scarcity: Only two left!",
+            "es": "escasez → urgencia"
+          },
+          {
+            "en": "social proof: 10,000 people bought this.",
+            "es": "lo que compran los demás"
+          },
+          {
+            "en": "anchoring: It was €150, now it's €75.",
+            "es": "el primer precio marca el valor"
+          },
+          {
+            "en": "I fell for the limited-time offer.",
+            "es": "caí en la oferta (fall for, not fall on)"
+          },
+          {
+            "en": "I always fall for those kinds of offers.",
+            "es": "siempre caigo en ese tipo de ofertas"
+          }
+        ]
+      },
+      {
+        "icon": "🍿",
+        "title": "The decoy effect at the cinema",
+        "context": "Small popcorn €3.50, medium €6.50, large €7. The medium is there to make the large one look like a great deal.",
+        "phrases": [
+          {
+            "en": "For 50 cents more, we get the large one.",
+            "es": "por 50 céntimos más"
+          },
+          {
+            "en": "the decoy effect",
+            "es": "el efecto señuelo"
+          },
+          {
+            "en": "Everything is dubbed.",
+            "es": "todo está doblado"
+          }
+        ]
+      },
+      {
+        "icon": "💶",
+        "title": "Making ends meet",
+        "context": "Not everyone can splurge: for many people, the challenge is getting to the end of the month.",
+        "phrases": [
+          {
+            "en": "It's hard to make ends meet on one salary.",
+            "es": "llegar a fin de mes"
+          },
+          {
+            "en": "to get by",
+            "es": "apañárselas"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cls": "brain_buffet_20261126",
+    "date": "2026-11-26",
+    "topic": "Safety on the Road",
+    "icon": "🚦",
+    "context": "Who is responsible for road safety: pedestrians, drivers or the government? Giovanna compared the road laws in Spain and then used seatbelts to show the four conditionals.",
+    "situations": [
+      {
+        "icon": "🚶",
+        "title": "Crossing the street",
+        "context": "Pedestrians have a responsibility too: stop, look and make sure the drivers can see you.",
+        "phrases": [
+          {
+            "en": "Look both ways before crossing.",
+            "es": "mira a ambos lados"
+          },
+          {
+            "en": "the zebra crossing / pedestrian crossing",
+            "es": "el paso de cebra"
+          },
+          {
+            "en": "the traffic lights",
+            "es": "el semáforo"
+          },
+          {
+            "en": "Stop at the curb to look and be seen.",
+            "es": "el bordillo"
+          }
+        ]
+      },
+      {
+        "icon": "🚗",
+        "title": "Behind the wheel",
+        "context": "Drivers follow the signs, keep calm in a jam and keep their hands off the phone.",
+        "phrases": [
+          {
+            "en": "not speeding",
+            "es": "no correr, no exceder la velocidad"
+          },
+          {
+            "en": "Stay calm in a traffic jam.",
+            "es": "un atasco"
+          },
+          {
+            "en": "Using mobile phones while driving is banned.",
+            "es": "está prohibido"
+          },
+          {
+            "en": "hands-free",
+            "es": "manos libres"
+          },
+          {
+            "en": "a traffic ticket",
+            "es": "una multa"
+          },
+          {
+            "en": "the glove box",
+            "es": "la guantera"
+          }
+        ]
+      },
+      {
+        "icon": "🏛️",
+        "title": "The government's job",
+        "context": "Signs in place, roads in good condition, and every car checked once in a while.",
+        "phrases": [
+          {
+            "en": "Paint road markings and keep roads in good condition.",
+            "es": "las marcas viales"
+          },
+          {
+            "en": "a technical inspection (the ITV)",
+            "es": "la ITV"
+          },
+          {
+            "en": "a zero-emissions zone",
+            "es": "zona de bajas emisiones"
+          },
+          {
+            "en": "compulsory / mandatory / obligatory",
+            "es": "obligatorio"
+          }
+        ]
+      },
+      {
+        "icon": "👶",
+        "title": "Travelling with children",
+        "context": "Kids go in the back seat, in their own seat, never on someone's lap.",
+        "phrases": [
+          {
+            "en": "a child seat",
+            "es": "una silla infantil"
+          },
+          {
+            "en": "wearing a seatbelt",
+            "es": "con el cinturón puesto"
+          },
+          {
+            "en": "Turn off the passenger airbag for a baby seat.",
+            "es": "desactivar el airbag"
+          }
+        ]
+      },
+      {
+        "icon": "😴",
+        "title": "Tired or after a drink",
+        "context": "There's no law about driving tired, it's common sense. Drinking is another story.",
+        "phrases": [
+          {
+            "en": "You shouldn't drive if you're tired.",
+            "es": "no deberías conducir cansado"
+          },
+          {
+            "en": "It's common sense.",
+            "es": "es de sentido común"
+          },
+          {
+            "en": "one for the road",
+            "es": "la última (copa)"
+          },
+          {
+            "en": "If he hadn't had a drink, he wouldn't have crashed his new car.",
+            "es": "3rd conditional"
+          }
+        ]
+      },
+      {
+        "icon": "🔒",
+        "title": "One seatbelt, four conditionals",
+        "context": "The same object, four different meanings depending on the conditional.",
+        "phrases": [
+          {
+            "en": "If I wear a seatbelt, I sometimes feel uncomfortable.",
+            "es": "zero: a real situation"
+          },
+          {
+            "en": "Seatbelts won't be necessary if we have more driverless cars.",
+            "es": "first: possible future"
+          },
+          {
+            "en": "If wearing seatbelts weren't the law, many people would still wear them.",
+            "es": "second: hypothetical present"
+          },
+          {
+            "en": "I would have had a serious injury if I hadn't had a seatbelt on.",
+            "es": "third: hypothetical past"
+          }
+        ]
+      },
+      {
+        "icon": "🚴",
+        "title": "What if…?",
+        "context": "Practice sentences: pick the right form and never put will or would in the if half.",
+        "phrases": [
+          {
+            "en": "If drivers don't use mobile phones, they will be more focused on the road.",
+            "es": "not ✗ won't use"
+          },
+          {
+            "en": "There would be fewer accidents if all cyclists used lights at night.",
+            "es": "2nd conditional"
+          },
+          {
+            "en": "If the building site had improved its safety, there wouldn't have been an accident.",
+            "es": "3rd conditional"
+          },
+          {
+            "en": "If I had studied more, I would have passed it.",
+            "es": "not ✗ If I would have studied"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cls": "brain_buffet_20261119",
+    "date": "2026-11-19",
+    "topic": "Early Birds and Night Owls",
+    "icon": "⏰",
+    "context": "Do you tend to wake up early? Giovanna, a night owl, talked about mornings, routines and Christmas mode, then showed three ways to talk about what is generally true.",
+    "situations": [
+      {
+        "icon": "🐦",
+        "title": "Early bird or night owl?",
+        "context": "Giovanna is a night owl: Spain's later routine suits her much better than Germany's.",
+        "phrases": [
+          {
+            "en": "an early bird",
+            "es": "madrugador"
+          },
+          {
+            "en": "a night owl",
+            "es": "ave nocturna"
+          },
+          {
+            "en": "The early bird catches the worm.",
+            "es": "al que madruga, Dios le ayuda"
+          },
+          {
+            "en": "We're polar opposites.",
+            "es": "polos opuestos"
+          }
+        ]
+      },
+      {
+        "icon": "🛏️",
+        "title": "Getting out of bed",
+        "context": "\"The worst thing about waking up is getting out of bed.\" No nap for Giovanna: it would mean waking up twice a day!",
+        "phrases": [
+          {
+            "en": "to take a nap",
+            "es": "echarse la siesta"
+          },
+          {
+            "en": "to make the most of your day",
+            "es": "aprovechar el día"
+          },
+          {
+            "en": "I'm not a morning person.",
+            "es": "no soy de mañanas"
+          },
+          {
+            "en": "I tend not to set an alarm.",
+            "es": "no suelo poner alarma"
+          }
+        ]
+      },
+      {
+        "icon": "🎄",
+        "title": "Christmas mode",
+        "context": "In mid-November the Christmas decorations were already up in Giovanna's house.",
+        "phrases": [
+          {
+            "en": "to put up the Christmas tree / decorations",
+            "es": "poner el árbol"
+          },
+          {
+            "en": "to be in Christmas mode",
+            "es": "estar en modo Navidad"
+          },
+          {
+            "en": "to be in Grinch mode",
+            "es": "estar en modo Grinch"
+          },
+          {
+            "en": "I'm not in the mood.",
+            "es": "no estoy de humor"
+          }
+        ]
+      },
+      {
+        "icon": "🏋️",
+        "title": "Weekend mornings",
+        "context": "Soraya, Iris and Randall describe their weekend mornings: some rush to the gym, some take it slow.",
+        "phrases": [
+          {
+            "en": "Generally speaking, I feel most productive early in the day.",
+            "es": "en general"
+          },
+          {
+            "en": "Overall, I prefer to take it slow.",
+            "es": "tomárselo con calma"
+          },
+          {
+            "en": "to hit the gym",
+            "es": "ir al gimnasio"
+          },
+          {
+            "en": "breakfast for dinner",
+            "es": "desayuno de cena"
+          }
+        ]
+      },
+      {
+        "icon": "📊",
+        "title": "What's generally true",
+        "context": "Three tools: a general view at the start (with a comma), a frequency adverb, or tend to.",
+        "phrases": [
+          {
+            "en": "Generally speaking, · Overall, · On the whole,",
+            "es": "first, with a comma"
+          },
+          {
+            "en": "I usually read a book in the evening.",
+            "es": "between subject and verb"
+          },
+          {
+            "en": "I am sometimes tired.",
+            "es": "after the verb to be"
+          },
+          {
+            "en": "I tend to fall asleep before midnight.",
+            "es": "tend to + base verb"
+          },
+          {
+            "en": "I tend not to have lunch at home.",
+            "es": "not ✗ tend to not"
+          }
+        ]
+      },
+      {
+        "icon": "✏️",
+        "title": "Rewrite it",
+        "context": "Same idea, a different tool.",
+        "phrases": [
+          {
+            "en": "On the whole, I'm happier with a regular routine.",
+            "es": "← I tend to be happier…"
+          },
+          {
+            "en": "I tend to waste time doing unimportant things.",
+            "es": "← I often waste time…"
+          },
+          {
+            "en": "I tend not to do the same thing every weekend.",
+            "es": "← I hardly ever do…"
+          },
+          {
+            "en": "Overall, I like to finish one task before another.",
+            "es": "← I always like to…"
+          }
+        ]
+      },
+      {
+        "icon": "📱",
+        "title": "Meeting online",
+        "context": "Homework: post a sentence about your routine in the feed and tag Giovanna.",
+        "phrases": [
+          {
+            "en": "to tag someone",
+            "es": "etiquetar"
+          },
+          {
+            "en": "to put a face to the name",
+            "es": "ponerle cara a un nombre"
+          },
+          {
+            "en": "She's moving back to Spain soon.",
+            "es": "volver a mudarse a España"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cls": "brain_buffet_20261112",
+    "date": "2026-11-12",
+    "topic": "Procrastination",
+    "icon": "🐌",
+    "context": "Why do we put off the things that would make our lives easier? Giovanna shared her own \"snowball\" mornings, ran a poll on what kind of procrastinator we are, and taught the language of delaying things.",
+    "situations": [
+      {
+        "icon": "🌫️",
+        "title": "Miserable weather",
+        "context": "Giovanna's mum is visiting from Brazil, and northern France has been grey and foggy ever since. Meanwhile, 24 degrees in Barcelona.",
+        "phrases": [
+          {
+            "en": "chilly · foggy",
+            "es": "fresquito · con niebla"
+          },
+          {
+            "en": "miserable weather",
+            "es": "un tiempo horrible"
+          },
+          {
+            "en": "my drink of choice",
+            "es": "mi bebida preferida"
+          },
+          {
+            "en": "a long weekend",
+            "es": "un puente"
+          },
+          {
+            "en": "Go figure!",
+            "es": "¡vete a saber!"
+          }
+        ]
+      },
+      {
+        "icon": "🍽️",
+        "title": "The snowball morning",
+        "context": "Breakfast, then the dishwasher needs unloading, then the kitchen cloth is dirty, then the laundry… Nothing gets finished.",
+        "phrases": [
+          {
+            "en": "to unload the dishwasher",
+            "es": "vaciar el lavavajillas"
+          },
+          {
+            "en": "I suddenly have 20 other things to do.",
+            "es": "de repente tengo 20 cosas más"
+          },
+          {
+            "en": "I'm swamped with work.",
+            "es": "estoy hasta arriba"
+          },
+          {
+            "en": "Any kind of help comes in handy.",
+            "es": "viene bien"
+          },
+          {
+            "en": "Can you give me a hand?",
+            "es": "echar una mano"
+          }
+        ]
+      },
+      {
+        "icon": "🗳️",
+        "title": "What kind of procrastinator are you?",
+        "context": "The class poll: most of us either find 20 other things to do or wait until the last minute.",
+        "phrases": [
+          {
+            "en": "I start immediately.",
+            "es": "empiezo enseguida"
+          },
+          {
+            "en": "I plan everything but never start.",
+            "es": "lo planeo todo y no empiezo"
+          },
+          {
+            "en": "I wait until the last minute.",
+            "es": "hasta el último momento"
+          },
+          {
+            "en": "a procrastinator",
+            "es": "alguien que lo deja todo para luego"
+          }
+        ]
+      },
+      {
+        "icon": "🧾",
+        "title": "The task you keep putting off",
+        "context": "Avoiding it gives short-term relief but long-term stress: it stays in the back of your head.",
+        "phrases": [
+          {
+            "en": "I always put off doing my taxes.",
+            "es": "posponer"
+          },
+          {
+            "en": "I finally got around to cleaning the garage.",
+            "es": "por fin encontré tiempo para"
+          },
+          {
+            "en": "I've been putting off opening my work emails.",
+            "es": "llevo tiempo posponiendo"
+          },
+          {
+            "en": "Get it out of the way!",
+            "es": "quítatelo de encima"
+          },
+          {
+            "en": "She's on sick leave.",
+            "es": "de baja médica"
+          }
+        ]
+      },
+      {
+        "icon": "📅",
+        "title": "The deadline",
+        "context": "You finish before or after the deadline, or you meet it, never \"at the deadline\".",
+        "phrases": [
+          {
+            "en": "a deadline",
+            "es": "la fecha de entrega"
+          },
+          {
+            "en": "I barely met the deadline.",
+            "es": "casi no llego"
+          },
+          {
+            "en": "I finished everything at the last minute.",
+            "es": "en el último momento"
+          },
+          {
+            "en": "The project feels completely overwhelming.",
+            "es": "es agobiante"
+          },
+          {
+            "en": "I feel overwhelmed.",
+            "es": "estoy agobiado"
+          }
+        ]
+      },
+      {
+        "icon": "📱",
+        "title": "Distractions",
+        "context": "We struggle to do something, so we avoid doing it, and the phone is always there.",
+        "phrases": [
+          {
+            "en": "My phone is my biggest distraction.",
+            "es": "mi mayor distracción"
+          },
+          {
+            "en": "I avoid checking emails at night.",
+            "es": "avoid + -ing"
+          },
+          {
+            "en": "I struggle to concentrate.",
+            "es": "struggle + to"
+          },
+          {
+            "en": "I keep putting off difficult tasks.",
+            "es": "keep + -ing"
+          },
+          {
+            "en": "I feel like giving up.",
+            "es": "tengo ganas de rendirme"
+          },
+          {
+            "en": "She managed to finish on time.",
+            "es": "consiguió terminar"
+          }
+        ]
+      },
+      {
+        "icon": "🚬",
+        "title": "Stop doing vs. stop to do",
+        "context": "Both are correct, but the meaning changes completely.",
+        "phrases": [
+          {
+            "en": "I stopped smoking.",
+            "es": "dejé de fumar"
+          },
+          {
+            "en": "I stopped to smoke.",
+            "es": "paré para fumar"
+          },
+          {
+            "en": "I stopped checking my phone.",
+            "es": "dejé de mirar el móvil"
+          },
+          {
+            "en": "I stopped to check my phone.",
+            "es": "paré para mirar el móvil"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cls": "brain_buffet_20261105",
+    "date": "2026-11-05",
+    "topic": "Decision Fatigue",
+    "icon": "🤯",
+    "context": "Making decision after decision is exhausting, and the more options we have, the harder it gets. Giovanna started with streaming platforms and TV series, then moved on to the paradox of choice and the language of deciding.",
+    "situations": [
+      {
+        "icon": "📺",
+        "title": "Hooked on a series",
+        "context": "Giovanna used to go home on her lunch break just to watch Dexter. The class's favourites: Breaking Bad, Slow Horses, Peaky Blinders…",
+        "phrases": [
+          {
+            "en": "to be hooked on a series",
+            "es": "estar enganchado"
+          },
+          {
+            "en": "Peaky Blinders has a tricky accent.",
+            "es": "un acento difícil"
+          },
+          {
+            "en": "bold vs. bald",
+            "es": "audaz / negrita vs. calvo"
+          }
+        ]
+      },
+      {
+        "icon": "🛋️",
+        "title": "Friday night on the sofa",
+        "context": "Choose a platform, then a series… 30 minutes to an hour later, Giovanna watches nothing. She cancelled several platforms.",
+        "phrases": [
+          {
+            "en": "to scroll through endless titles",
+            "es": "pasar títulos sin fin"
+          },
+          {
+            "en": "to check the ratings",
+            "es": "mirar las valoraciones"
+          },
+          {
+            "en": "Too many options: it was overwhelming.",
+            "es": "abrumador"
+          },
+          {
+            "en": "I ended up watching nothing.",
+            "es": "acabé sin ver nada"
+          },
+          {
+            "en": "We ended up ordering takeaway.",
+            "es": "acabamos pidiendo comida"
+          }
+        ]
+      },
+      {
+        "icon": "🍝",
+        "title": "10 dishes or 100?",
+        "context": "The paradox of choice: more options make deciding harder. Everyone chose a familiar restaurant, and a short menu.",
+        "phrases": [
+          {
+            "en": "a familiar restaurant or somewhere completely new?",
+            "es": "uno de siempre o uno nuevo"
+          },
+          {
+            "en": "100 dishes would drive me mad.",
+            "es": "me volvería loco"
+          },
+          {
+            "en": "Coffee or water? I think I'll go with water.",
+            "es": "me quedo con el agua"
+          }
+        ]
+      },
+      {
+        "icon": "💼",
+        "title": "Two job offers",
+        "context": "A well-paid but boring job, or a fascinating but lower-paid one? The class was divided.",
+        "phrases": [
+          {
+            "en": "I'm torn between two job offers.",
+            "es": "estoy dividido"
+          },
+          {
+            "en": "I can't make up my mind.",
+            "es": "no consigo decidirme"
+          },
+          {
+            "en": "She needs to make up her mind.",
+            "es": "change the possessive"
+          },
+          {
+            "en": "to weigh up the pros and cons",
+            "es": "sopesar los pros y los contras"
+          },
+          {
+            "en": "the drawbacks",
+            "es": "las desventajas"
+          }
+        ]
+      },
+      {
+        "icon": "🏠",
+        "title": "Moving house or buying a car",
+        "context": "Big decisions are the ones we reconsider, so don't decide too quickly.",
+        "phrases": [
+          {
+            "en": "I'm having second thoughts about moving.",
+            "es": "me lo estoy pensando mejor"
+          },
+          {
+            "en": "I don't want to rush into anything.",
+            "es": "precipitarme"
+          },
+          {
+            "en": "The last time I had second thoughts was when I bought my house.",
+            "es": "always plural"
+          },
+          {
+            "en": "We ended up staying at home.",
+            "es": "al final nos quedamos en casa"
+          }
+        ]
+      },
+      {
+        "icon": "🤒",
+        "title": "Going with your gut",
+        "context": "Giovanna had a feeling her son was under the weather. An hour later she had to pick him up from school.",
+        "phrases": [
+          {
+            "en": "Sometimes I just go with my gut.",
+            "es": "me guío por el instinto"
+          },
+          {
+            "en": "to be under the weather",
+            "es": "estar pachucho"
+          },
+          {
+            "en": "I usually go with my gut when I meet people.",
+            "es": "al conocer gente"
+          }
+        ]
+      },
+      {
+        "icon": "🛒",
+        "title": "At the market",
+        "context": "Even small choices add up: fish or meat for dinner?",
+        "phrases": [
+          {
+            "en": "I'm torn between fish and meat.",
+            "es": "no sé si pescado o carne"
+          },
+          {
+            "en": "I can't make up my mind.",
+            "es": "not ✗ can't to make up"
+          },
+          {
+            "en": "The house is too quiet.",
+            "es": "demasiado (too = usually negative)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cls": "brain_buffet_20261029",
+    "date": "2026-10-29",
+    "topic": "General Knowledge & Quiz Shows",
+    "icon": "🧠",
+    "context": "Just before Halloween, Giovanna turned the class into a quiz show: general knowledge questions about the world, all asked with question tags, our Spanish ¿verdad?",
+    "situations": [
+      {
+        "icon": "🎃",
+        "title": "Halloween: is it a thing?",
+        "context": "Giovanna's first Halloween in France: ghosts and spiders in the garden, and at first no idea if anyone celebrated it there.",
+        "phrases": [
+          {
+            "en": "We didn't know if Halloween was a thing here.",
+            "es": "si existía, si era habitual"
+          },
+          {
+            "en": "It's a thing, and it's a big thing!",
+            "es": "y mucho"
+          },
+          {
+            "en": "The whole community takes part.",
+            "es": "participa"
+          }
+        ]
+      },
+      {
+        "icon": "👻",
+        "title": "Trick-or-treating",
+        "context": "Children go door to door in costume, and the neighbours give out candy.",
+        "phrases": [
+          {
+            "en": "trick-or-treating",
+            "es": "ir pidiendo caramelos"
+          },
+          {
+            "en": "to dress up · a costume",
+            "es": "disfrazarse · un disfraz"
+          },
+          {
+            "en": "Nuria is going to be a dangerous clown.",
+            "es": "va a ir de payaso"
+          },
+          {
+            "en": "to give out candy",
+            "es": "repartir caramelos"
+          },
+          {
+            "en": "to have a laugh · to take your mind off something",
+            "es": "pasarlo bien · distraerse"
+          }
+        ]
+      },
+      {
+        "icon": "🎓",
+        "title": "How's your general knowledge?",
+        "context": "Which one describes you? The last one is a polite way of saying you know nothing!",
+        "phrases": [
+          {
+            "en": "general knowledge",
+            "es": "cultura general"
+          },
+          {
+            "en": "I know enough.",
+            "es": "sé lo suficiente"
+          },
+          {
+            "en": "I remember facts on different subjects from school.",
+            "es": "datos de distintas materias"
+          },
+          {
+            "en": "It would be great to know more.",
+            "es": "estaría bien saber más"
+          }
+        ]
+      },
+      {
+        "icon": "💰",
+        "title": "Who Wants to Be a Millionaire?",
+        "context": "On a quiz show you're not sure, so you check: positive statement, negative tag, and vice versa.",
+        "phrases": [
+          {
+            "en": "The driest place in the world is in the Atacama Desert, isn't it?",
+            "es": "Yes, it is."
+          },
+          {
+            "en": "The Nile doesn't run through Sudan, does it?",
+            "es": "Yes, it does."
+          },
+          {
+            "en": "The Lord of the Rings wasn't filmed in New Zealand, was it?",
+            "es": "Yes, it was."
+          },
+          {
+            "en": "There are 30 stars on the US flag, aren't there?",
+            "es": "No, there aren't: 50."
+          },
+          {
+            "en": "Mount Everest will probably be higher in the future, won't it?",
+            "es": "Yes, it will."
+          }
+        ]
+      },
+      {
+        "icon": "🌍",
+        "title": "Fast and furious",
+        "context": "Complete the tag, then check at home if each one is true or false.",
+        "phrases": [
+          {
+            "en": "The capital city of Australia is Melbourne, isn't it?",
+            "es": "same tense"
+          },
+          {
+            "en": "Polar bears don't live in Antarctica, do they?",
+            "es": "normal verb → auxiliary"
+          },
+          {
+            "en": "The Summer Olympics won't be held in 2030, will they?",
+            "es": "plural → they"
+          },
+          {
+            "en": "World War II started in 1938, didn't it?",
+            "es": "past → did"
+          },
+          {
+            "en": "Serena Williams wasn't a professional swimmer, was she?",
+            "es": "same person"
+          }
+        ]
+      },
+      {
+        "icon": "🍫",
+        "title": "¿Verdad?",
+        "context": "Every time you say ¿verdad? in Spanish, translate it in your head. The statement is never a question.",
+        "phrases": [
+          {
+            "en": "You like chocolate, don't you?",
+            "es": "¿te gusta el chocolate, verdad?"
+          },
+          {
+            "en": "She doesn't live here, does she?",
+            "es": "no vive aquí, ¿verdad?"
+          },
+          {
+            "en": "You are tired, aren't you?",
+            "es": "¿estás cansado, verdad?"
+          },
+          {
+            "en": "They don't have a car, do they?",
+            "es": "no tienen coche, ¿verdad?"
+          }
+        ]
+      },
+      {
+        "icon": "😏",
+        "title": "What your tag gives away",
+        "context": "The tag shows what you believe. If you're already sure, a tag can sound passive-aggressive!",
+        "phrases": [
+          {
+            "en": "It is in the Atacama, isn't it?",
+            "es": "I think it is"
+          },
+          {
+            "en": "It isn't in the Atacama, is it?",
+            "es": "I think it isn't"
+          },
+          {
+            "en": "ain't",
+            "es": "very informal, not correct"
+          }
+        ]
+      }
+    ]
+  }
+]

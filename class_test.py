@@ -147,6 +147,7 @@ st.write(
 
 CACHE_PATH = BASE_PATH / "class_cache.json"
 WALL_PATH = BASE_PATH / "wall_phrasal_verbs.json"
+BB_TOPICS_PATH = BASE_PATH / "brain_buffet_topics.json"
 
 
 def _render_hotspot_image(img_path, hotspots):
@@ -792,6 +793,74 @@ def _render_phrasal_wall(wall):
     st.html(css + "".join(rows))
 
 
+def _load_bb_topics():
+    if not BB_TOPICS_PATH.exists():
+        return []
+    return _read_json_cached(str(BB_TOPICS_PATH), BB_TOPICS_PATH.stat().st_mtime)
+
+
+def _render_bb_topics(topics):
+    """Giovanna's topics: one block per class (newest first), each a grid of
+    situation cards with an icon, a short context and the class's key phrases."""
+    if not topics:
+        st.info("Giovanna's topics are not available yet.")
+        return
+
+    st.markdown(
+        "The topics Giovanna brings to Brain Buffet, told as everyday **situations**. "
+        "Read the context, then try using each phrase in a sentence of your own."
+    )
+    css = """<style>
+.bt-topic{margin:0 0 30px 0;}
+.bt-head{display:flex;align-items:center;gap:14px;background:#002462;color:#fff;
+  border-radius:12px;padding:12px 18px;}
+.bt-head .bt-big{font-size:2.4em;line-height:1;}
+.bt-head .bt-name{color:#fff;font-size:1.3em;font-weight:700;}
+.bt-head .bt-date{font-size:.8em;opacity:.8;}
+.bt-head .bt-where{color:#fff;font-size:.8em;opacity:.85;margin-left:auto;white-space:nowrap;}
+.bt-ctx{margin:10px 2px 12px 2px;font-style:italic;}
+.bt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;}
+.bt-card{border:2px solid #385DFF;border-radius:12px;padding:12px 14px;
+  background:color-mix(in srgb,#385DFF 7%,transparent);}
+.bt-icon{font-size:2.6em;text-align:center;line-height:1.2;}
+.bt-title{text-align:center;font-weight:700;font-size:1.05em;margin:2px 0 6px 0;}
+.bt-sctx{font-size:.88em;color:#888;margin-bottom:8px;}
+.bt-card ul{margin:0;padding-left:18px;}
+.bt-card li{margin:3px 0;font-size:.92em;}
+.bt-es{color:#888;font-size:.88em;}
+</style>"""
+    ordered = sorted(topics, key=lambda t: t["date"], reverse=True)
+    labels = [f'{t.get("icon", "")} {t["date"]} · {t["topic"]}' for t in ordered]
+    all_label = "📚 All topics"
+    choice = st.selectbox("Choose a topic", labels + [all_label], key="bb_topic")
+    shown = ordered if choice == all_label else [ordered[labels.index(choice)]]
+
+    blocks = []
+    for t in shown:
+        cards = []
+        for s in t["situations"]:
+            phrases = "".join(
+                f'<li><b>{html.escape(p["en"])}</b>'
+                + (f' <span class="bt-es">· {html.escape(p["es"])}</span>' if p.get("es") else "")
+                + "</li>"
+                for p in s["phrases"]
+            )
+            cards.append(
+                f'<div class="bt-card"><div class="bt-icon">{s.get("icon", "")}</div>'
+                f'<div class="bt-title">{html.escape(s["title"])}</div>'
+                f'<div class="bt-sctx">{html.escape(s["context"])}</div><ul>{phrases}</ul></div>'
+            )
+        # The ?class= deep link only handles Kyle classes, so point to the Classes sub-tab instead.
+        link = f'<span class="bt-where">Full class: Classes → {html.escape(t["date"])}</span>'
+        blocks.append(
+            f'<div class="bt-topic"><div class="bt-head"><span class="bt-big">{t.get("icon", "")}</span>'
+            f'<div><div class="bt-name">{html.escape(t["topic"])}</div><span class="bt-date">{html.escape(t["date"])}</span></div>'
+            f'{link}</div><div class="bt-ctx">{html.escape(t["context"])}</div>'
+            f'<div class="bt-grid">{"".join(cards)}</div></div>'
+        )
+    st.html(css + "".join(blocks))
+
+
 def _render_interrogative_challenge(pairs, section_audio):
     st.markdown("## ❓ The Interrogative Challenge")
     if not pairs:
@@ -880,7 +949,7 @@ def _render_warmup_linguo(all_qs):
 
     # ── start screen ────────────────────────────────────────────────────────
     if not st.session_state.linguo_started:
-        st.markdown("## 🦜 Warm-Up Linguo")
+        st.markdown("## 🦜 Warm-Up Lingo")
         st.markdown(
             f"**{len(all_qs)} questions** collected from all Kyle classes — "
             "shuffled fresh every round."
@@ -1055,7 +1124,7 @@ else:
     with tab_kyle:
         (kyle_tab_classes, kyle_tab_mindmap, kyle_tab_linguo, kyle_tab_agility,
          kyle_tab_interrogative, kyle_tab_reported, kyle_tab_wall) = st.tabs(
-            ["Classes", "🧠 Mind Map", "🦜 Warm-Up Linguo", "📘 Agility Accelerator",
+            ["Classes", "🧠 Mind Map", "🦜 Warm-Up Lingo", "📘 Agility Accelerator",
              "❓ The Interrogative Challenge", "📰 Reported Speech", "🧱 Wall of Phrasal Verbs"]
         )
         with kyle_tab_classes:
@@ -1086,7 +1155,11 @@ else:
         _render_teacher_tab(natural_classes, "sel_natural")
 
     with tab_brain_buffet:
-        _render_teacher_tab(brain_buffet_classes, "sel_brain_buffet")
+        bb_tab_classes, bb_tab_topics = st.tabs(["Classes", "💡 Giovanna's topics"])
+        with bb_tab_classes:
+            _render_teacher_tab(brain_buffet_classes, "sel_brain_buffet")
+        with bb_tab_topics:
+            _render_bb_topics(_load_bb_topics())
 
 # Footer logo: on a white chip because eclogo.png's black lettering vanishes in dark mode.
 _footer_logo = _media_src(LOGO_ON_LIGHT, "image/png")
