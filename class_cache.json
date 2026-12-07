@@ -33888,5 +33888,132 @@
         ]
       }
     ]
+  },
+  {
+    "id": "natural_20261204",
+    "title": "Natural English",
+    "date": "2026-12-04",
+    "topic": "Uses of the Verb \"To Mean\": Significar, Querer Decir, Tener la Intención & Implicar",
+    "teacher": "natural",
+    "sections": [
+      {
+        "title": "1. Discussion: Pronunciation vs. Accent",
+        "expanded": false,
+        "content": "Julia's point: sounding **natural** (using words and structures the way native speakers do) matters more than sounding native.\n\n- **Pronunciation** and **accent** are not the same thing. You can have a good pronunciation with a Spanish or French accent, and people will understand you perfectly.\n- Pronunciation matters because it can **change the meaning** of a word, e.g. different **vowel sounds** (sonidos vocales).\n- Book English is correct but can sound **academic** or **robotic**: *I have the intention to go to the park* is grammatically fine but sounds artificial. Natural: *I **meant** to go to the park.*\n\n**Careful:** *Are you being **mean** to me?* uses **mean** as an **adjective** (malo, mezquino). Today it's only the **verb**, which has three common uses."
+      },
+      {
+        "title": "2. Mean = Significar / Querer Decir",
+        "expanded": false,
+        "content": "| Subject | Meaning | Example |\n|---|---|---|\n| a **word / concept** | significar | *Microphone **means** micrófono.* |\n| a **person** | querer decir, referirse a | *What do you **mean**?* → ¿Qué quieres decir? ¿A qué te refieres? |\n\nA person has no dictionary meaning, so with people **mean** is used to **clarify** what someone is saying.\n\nAsk in the **present simple** (the meaning is permanent) with the question \"sandwich\": **auxiliary + subject + verb**.\n\n### Ask about a concept\n- *What does **this word** mean?*\n- *What does **bottle** mean?*\n- *What does **this sentence** mean?*\n- *What does **skeptical** mean?* → escéptico, someone who doesn't easily believe everything.\n- *What does **this concept** / **this answer** mean?*\n- *What does **recipe** mean?*\n\n### Ask about a person\n- *What do **you** mean? · What does **she / he** mean? · What do **they** mean?*\n- *What does **Peter** mean? · What does **the manager** mean?*\n- *What do **the employees** mean? · What do **your friends** mean?*\n\n### Recipe vs. receipt\n- **recipe** → receta (de cocina).\n- **receipt** → recibo, ticket; the **p** is silent."
+      },
+      {
+        "title": "3. Mean To + Infinitive = Tener la Intención",
+        "expanded": false,
+        "content": "**Person + mean + to + infinitive:** *I mean to go, I mean to call, I mean to work…* Much more natural than *I have the intention to…*\n\nPast: **meant**, pronounced /ment/ (the vowel changes: not *mint*, not *meaned*).\n\nIt's **far more common in the past**: there was an intention, but in the end it didn't happen. The **negative** usually sounds apologetic: it wasn't my intention, but I did it.\n\n### Present → past → negative\n- *I **mean** to call you. → I **meant** to call you. → I **didn't mean** to call you.*\n- *She **means** to talk to you. → She **meant** to talk to you. → She **didn't mean** to talk to you.*\n- *We **mean** to send you an email. → We **meant** to send you an email. → We **didn't mean** to send you an email.*\n- *He **means** to ask her something. → He **meant** to ask her something. → He **didn't mean** to ask her **anything**.* (negative → *anything*)\n\n### Translations\n- *No era mi intención interrumpirte.* → **I didn't mean to interrupt you.**\n- *Tenía pensado escribirte un mensaje, pero se me olvidó.* → **I meant to text you, but I forgot.**\n- *¿Tenías realmente la intención de mudarte?* → **Did you really mean to move?**\n- *No era su intención ofenderte.* → **She didn't mean to offend you.**\n- *Él tenía la intención de venir a la fiesta, pero se quedó en casa.* → **He meant to come to the party, but he stayed at home.**\n\n**Escribir a alguien:** **to text someone** (the standard) or **to message someone**. *DM* is mostly Instagram."
+      },
+      {
+        "title": "4. Mean + -ing = Implicar / Suponer",
+        "expanded": false,
+        "content": "One action **implies** another: **action-ing + means + action-ing**. Always **means** (third person singular), because the subject is a single action.\n\nIn Spanish we also say *significa* here, but *implica* or *supone* is the better translation: *Ser autónomo implica sacrificarse mucho.*\n\n### Two actions → one sentence\n- *be freelance, work a lot* → **Being freelance means working a lot.**\n- *have a company, make sacrifices* → **Having a company means making sacrifices.**\n- *move abroad, leave your family* → **Moving abroad means leaving your family.**\n- *learn a language, make mistakes* → **Learning a language means making mistakes.** (Julia's favourite: making mistakes is normal.)\n\n### Leaving vs. living\n- **leaving** (marcharse) → long \"smiling\" /iː/.\n- **living** (vivir) → short, lazy /ɪ/."
+      }
+    ],
+    "tests": [
+      {
+        "title": "Test · Uses of the Verb \"To Mean\"",
+        "key": "natural_20261204_mean",
+        "qs": [
+          {
+            "q": "'What do you mean?' translates as…",
+            "opts": [
+              "¿Qué significas?",
+              "¿A qué te refieres?",
+              "¿Qué intención tienes?",
+              "¿Qué implica?"
+            ],
+            "ans": "¿A qué te refieres?"
+          },
+          {
+            "q": "Ask about the meaning of the word 'bottle':",
+            "opts": [
+              "What means bottle?",
+              "What does bottle mean?",
+              "What is bottle mean?",
+              "What do bottle means?"
+            ],
+            "ans": "What does bottle mean?"
+          },
+          {
+            "q": "In 'Are you being mean to me?', 'mean' is…",
+            "opts": [
+              "a verb meaning 'significar'",
+              "a verb meaning 'tener la intención'",
+              "an adjective meaning 'malo, mezquino'",
+              "a noun meaning 'medio'"
+            ],
+            "ans": "an adjective meaning 'malo, mezquino'"
+          },
+          {
+            "q": "The past of 'mean' is…",
+            "opts": [
+              "meaned, pronounced /miːnd/",
+              "meant, pronounced /ment/",
+              "meant, pronounced /miːnt/",
+              "mint"
+            ],
+            "ans": "meant, pronounced /ment/"
+          },
+          {
+            "q": "'No era mi intención interrumpirte' →",
+            "opts": [
+              "I didn't mean to interrupt you.",
+              "I didn't mean interrupting you.",
+              "I hadn't the intention to interrupt you.",
+              "I don't mean interrupt you."
+            ],
+            "ans": "I didn't mean to interrupt you."
+          },
+          {
+            "q": "'Tenía pensado escribirte, pero se me olvidó' →",
+            "opts": [
+              "I meant texting you, but I forgot.",
+              "I meant to text you, but I forgot.",
+              "I mean to text you, but I forgot.",
+              "I was meaning text you, but I forgot."
+            ],
+            "ans": "I meant to text you, but I forgot."
+          },
+          {
+            "q": "Complete: 'Moving abroad ___ your family.'",
+            "opts": [
+              "mean leave",
+              "means to leave",
+              "means leaving",
+              "meant living"
+            ],
+            "ans": "means leaving"
+          },
+          {
+            "q": "'Learning a language means making mistakes.' Here 'means' is closest to…",
+            "opts": [
+              "querer decir",
+              "tener la intención de",
+              "implicar, suponer",
+              "ser malo"
+            ],
+            "ans": "implicar, suponer"
+          },
+          {
+            "q": "Which word means 'receta (de cocina)'?",
+            "opts": [
+              "receipt",
+              "recipe",
+              "reception",
+              "recipient"
+            ],
+            "ans": "recipe"
+          }
+        ]
+      }
+    ]
   }
 ]
