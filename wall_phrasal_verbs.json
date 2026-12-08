@@ -743,6 +743,12 @@
             "meaning": "consist of",
             "example": "The committee is made up of three people.",
             "cls": "kyle_20261116"
+          },
+          {
+            "verb": "make up",
+            "meaning": "form a part or the whole of a group",
+            "example": "Italians and Irish made up the bulk of the workforce.",
+            "cls": "kyle_20261208"
           }
         ]
       }
@@ -774,6 +780,19 @@
             "meaning": "return to a place away from the person you are talking to (there)",
             "example": "Oh, I'm on the plane. I'm going back to Spain.",
             "cls": "kyle_20261203"
+          }
+        ]
+      },
+      {
+        "concept": "Restraining",
+        "es": "sujetar, contener",
+        "icon": "✋",
+        "verbs": [
+          {
+            "verb": "hold back",
+            "meaning": "hold something so it doesn't move away; restrain",
+            "example": "She's trying to hold back her umbrella in the strong wind.",
+            "cls": "kyle_20261208"
           }
         ]
       }
@@ -857,6 +876,19 @@
             "meaning": "give away as a raffle prize",
             "example": "To raise money, you can raffle something off.",
             "cls": "kyle_20261126"
+          }
+        ]
+      },
+      {
+        "concept": "Repelling",
+        "es": "defenderse de, rechazar",
+        "icon": "🛡️",
+        "verbs": [
+          {
+            "verb": "fend off",
+            "meaning": "defend yourself against something (an illness, an attack)",
+            "example": "Squeeze a lemon and add some honey to fend off a cold.",
+            "cls": "kyle_20261208"
           }
         ]
       }
