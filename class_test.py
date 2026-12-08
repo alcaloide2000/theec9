@@ -447,7 +447,7 @@ def _render_tests(cls):
                 )
 
 
-def _render_teacher_tab(classes, sel_key):
+def _render_teacher_tab(classes, sel_key, label="Select a class"):
     if not classes:
         st.info("No classes available yet.")
         return
@@ -470,7 +470,7 @@ def _render_teacher_tab(classes, sel_key):
         st.session_state[sel_key] = st.session_state[widget_key]
 
     st.selectbox(
-        "Select a class",
+        label,
         options=range(len(sorted_cls)),
         format_func=lambda i: f"{'🆕 ' if i == 0 else ''}{sorted_cls[i]['date']} · {sorted_cls[i]['topic']}",
         key=widget_key,
@@ -1105,6 +1105,7 @@ else:
     juls_classes = [c for c in _cache if c.get("teacher") == "juls"]
     natural_classes = [c for c in _cache if c.get("teacher") == "natural"]
     brain_buffet_classes = [c for c in _cache if c.get("teacher") == "brain_buffet"]
+    podcast_episodes = [c for c in _cache if c.get("teacher") == "kyle_podcast"]
 
     _inject_tab_avatars([
         BASE_PATH / "assets/profilepictures/kyle.jpg",
@@ -1112,13 +1113,15 @@ else:
         BASE_PATH / "assets/profilepictures/juls.jpg",
         BASE_PATH / "assets/profilepictures/julia.jpg",
         BASE_PATH / "assets/profilepictures/brain_buffet.png",
+        BASE_PATH / "assets/profilepictures/kyle.jpg",
     ])
-    tab_kyle, tab_julia, tab_juls, tab_natural, tab_brain_buffet = st.tabs([
+    tab_kyle, tab_julia, tab_juls, tab_natural, tab_brain_buffet, tab_podcast = st.tabs([
         "English with Kyle",
         "Essential English · Julia",
         "English Time with Juls",
         "Natural English",
         "Brain Buffet",
+        "🎧 Kyle's podcast",
     ])
 
     with tab_kyle:
@@ -1160,6 +1163,9 @@ else:
             _render_teacher_tab(brain_buffet_classes, "sel_brain_buffet")
         with bb_tab_topics:
             _render_bb_topics(_load_bb_topics())
+
+    with tab_podcast:
+        _render_teacher_tab(podcast_episodes, "sel_podcast", label="Select an episode")
 
 # Footer logo: on a white chip because eclogo.png's black lettering vanishes in dark mode.
 _footer_logo = _media_src(LOGO_ON_LIGHT, "image/png")
