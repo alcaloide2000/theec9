@@ -34451,5 +34451,173 @@
         ]
       }
     ]
+  },
+  {
+    "id": "julia_20261209",
+    "title": "Essential English",
+    "date": "2026-12-09",
+    "topic": "Go Back vs. Come Back",
+    "teacher": "julia",
+    "sections": [
+      {
+        "title": "1. Discussion: Long Weekend, Bank Holiday & Day Off",
+        "expanded": false,
+        "content": "Spain had just had a long weekend, so Julia reviewed how to talk about days without work.\n\n- **a long weekend** → un puente. English keeps it simple: a weekend that is longer.\n- **a bank holiday** / **a public holiday** → un festivo, a day off for everyone in a town, city or country. Julia prefers *bank holiday*.\n- **a day off** → un día libre, a day without **work** that can be just for you: *It's my day off.* Think of it as being \"off\", switched off from work.\n- **to take a day off** → cogerse un día libre. Put the day at the end: *I took Monday off.* · *I'm taking tomorrow off.*\n- Many regions only had a bank holiday on Tuesday, **so they took Monday off**.\n- ✗ ~~I have a free day~~ for work. **I'm free on Monday** means free in every way: no work, no plans, no responsibilities. For work, say **a day off**.\n- **a holiday** sounds more like a longer period (a few days, the summer).\n- **Tuesday** is pronounced with a *\"ch\"* sound: *\"chews-day\"*.\n\n**Useful vocabulary:**\n- **cozy** → acogedor: *December is very cozy.*\n- **to be in my top five** → estar en mi top cinco.\n- **It's not a big deal** → no es para tanto."
+      },
+      {
+        "title": "2. Go Back vs. Come Back",
+        "expanded": true,
+        "content": "Spanish has one verb, **volver**. English has three ways to say it:\n\n- **return** → the universal one. Correct, but a bit more **formal** and less common.\n- **come back** and **go back** → the everyday ones. The meaning is exactly the same (*volver*); only the **direction** changes.\n- (*turn* is not *volver*: it means to turn around, darse la vuelta.)\n\n### The rule: the speaker's location\nForget the usual idea that it depends on **who** does the action or on where that person comes from. **The subject doesn't matter.** The only thing to consider is **where you, the speaker, are right now**, at the moment you say the sentence.\n\n| | Direction | Example (Julia is at home in Madrid) |\n|---|---|---|\n| **come back** | **towards me**: my house, my town, my city, my country | *My sister will **come back** to my house tomorrow.* |\n| **go back** | **any other direction**, away from where I am now | *My sister will **go back** to Italy next week.* |\n\n- It doesn't matter that it isn't the sister's home: she's coming in **my** direction.\n- *Pepe* is English and has only been to Spain once. Julia is in Spain, so: *Pepe wants to **come back** to Spain.* But: *Pepe wants to **go back** to Portugal.*\n- If Julia were **at the office**, the same sentence changes: *My sister will **go back** to my house tomorrow*, because her house is now a different direction.\n- So **two people can say the same sentence differently** and both be right: it depends on where each speaker is.\n- A student's example: *My friend **came back** from Belgrade today, and she will **go back** to Belgrade again next year.*\n- You can only *volver* somewhere you've already been. Going somewhere for the first time is just **go** / **come**.\n- **Tip:** don't memorise it, **visualise it**: you in relation to the rest of the world."
+      },
+      {
+        "title": "3. Practice: Subject + Place + Moment",
+        "expanded": false,
+        "content": "Julia gave a subject, a place and a moment. Choose **go back** or **come back** for **your** location, and conjugate it for the moment. Say the sentence out loud, then repeat it. (Answers for Julia: at home, in Madrid.)\n\n| Prompt | Answer (Julia, at home in Madrid) |\n|---|---|\n| my boss · the office · yesterday | *My boss **went back** to the office yesterday.* (If you're at the office: **came back**.) |\n| the president · Madrid · tomorrow | *The president **will come back** to Madrid tomorrow.* (Not in Madrid: **will go back**.) |\n| Mary · the cinema · every week | *Mary **goes back** to the cinema every week.* |\n| the actors · Europe · already | *The actors **have already come back** to Europe.* |\n| my friends · England · soon | *My friends **want to go back** to England soon.* |\n| my neighbours · my house · next Tuesday | *My neighbours **will come back** to my house next Tuesday.* |\n\n**Notes:**\n- **already** → present perfect, and it goes **between** *have* and the verb: *have already come back*.\n- **home vs. my house:** *come back home* could mean their home or yours. To talk about **your** house, say **my house**. Use *home* on its own, without a possessive (✗ ~~my home~~ sounds odd here).\n- For plans that are already fixed, the **present continuous** works for the future, like the Spanish present: *My mother **is coming back** next week.* (*Mi madre viene la semana que viene.*) *Will* and *going to* are also fine; the futures are often interchangeable, depending on how sure you are."
+      }
+    ],
+    "tests": [
+      {
+        "title": "Test · Go Back vs. Come Back",
+        "key": "julia_dec09_t1",
+        "qs": [
+          {
+            "q": "What decides whether we say 'go back' or 'come back'?",
+            "opts": [
+              "Where the speaker is when saying the sentence",
+              "Who does the action",
+              "Where the subject was born",
+              "Whether the sentence is in the past or the future"
+            ],
+            "ans": "Where the speaker is when saying the sentence"
+          },
+          {
+            "q": "Julia is at home. 'Mi hermana va a volver a mi casa mañana.' →",
+            "opts": [
+              "My sister will come back to my house tomorrow.",
+              "My sister will go back to my house tomorrow.",
+              "My sister will come back to my home tomorrow.",
+              "My sister will return back to my house tomorrow."
+            ],
+            "ans": "My sister will come back to my house tomorrow."
+          },
+          {
+            "q": "Julia is at the office. 'Mi hermana va a volver a mi casa mañana.' →",
+            "opts": [
+              "My sister will go back to my house tomorrow.",
+              "My sister will come back to my house tomorrow.",
+              "My sister will go back to the house of me tomorrow.",
+              "My sister comes back to my house tomorrow."
+            ],
+            "ans": "My sister will go back to my house tomorrow."
+          },
+          {
+            "q": "You are in Spain. 'Pepe quiere volver a Portugal.' →",
+            "opts": [
+              "Pepe wants to go back to Portugal.",
+              "Pepe wants to come back to Portugal.",
+              "Pepe wants come back to Portugal.",
+              "Pepe wants to go back at Portugal."
+            ],
+            "ans": "Pepe wants to go back to Portugal."
+          },
+          {
+            "q": "You are not at the office. My boss · the office · yesterday →",
+            "opts": [
+              "My boss went back to the office yesterday.",
+              "My boss came back to the office yesterday.",
+              "My boss has gone back to the office yesterday.",
+              "My boss goes back to the office yesterday."
+            ],
+            "ans": "My boss went back to the office yesterday."
+          },
+          {
+            "q": "You are in Europe. The actors · Europe · already →",
+            "opts": [
+              "The actors have already come back to Europe.",
+              "The actors have come back already to Europe.",
+              "The actors already came back to Europe.",
+              "The actors have already gone back to Europe."
+            ],
+            "ans": "The actors have already come back to Europe."
+          },
+          {
+            "q": "Which way of saying 'volver' is correct but more formal and less common?",
+            "opts": [
+              "return",
+              "come back",
+              "go back",
+              "turn"
+            ],
+            "ans": "return"
+          },
+          {
+            "q": "Why does Julia recommend 'my house' instead of 'home' in 'My neighbours will come back to ___'?",
+            "opts": [
+              "'Home' could mean their home or yours",
+              "'Home' is always wrong after 'come back'",
+              "'My house' is more informal",
+              "'Home' can only be used in the past"
+            ],
+            "ans": "'Home' could mean their home or yours"
+          }
+        ]
+      },
+      {
+        "title": "Test · Days Off & Holidays",
+        "key": "julia_dec09_t2",
+        "qs": [
+          {
+            "q": "'Un puente' (fin de semana largo) →",
+            "opts": [
+              "a long weekend",
+              "a bridge weekend",
+              "a bank holiday",
+              "a free weekend"
+            ],
+            "ans": "a long weekend"
+          },
+          {
+            "q": "'Un festivo' (for everyone in a city or country) →",
+            "opts": [
+              "a bank holiday",
+              "a day off",
+              "a free day",
+              "a long weekend"
+            ],
+            "ans": "a bank holiday"
+          },
+          {
+            "q": "For work, 'Hoy es mi día libre' →",
+            "opts": [
+              "It's my day off.",
+              "It's my free day.",
+              "It's my holiday day.",
+              "It's my off day free."
+            ],
+            "ans": "It's my day off."
+          },
+          {
+            "q": "'Me cogí el lunes libre.' →",
+            "opts": [
+              "I took Monday off.",
+              "I took off the Monday free.",
+              "I took a free Monday.",
+              "I took Monday of."
+            ],
+            "ans": "I took Monday off."
+          },
+          {
+            "q": "What does 'I'm free on Monday' suggest?",
+            "opts": [
+              "No work, no plans and no responsibilities at all",
+              "Only that you don't work that day",
+              "That Monday is a bank holiday",
+              "That you're on a long holiday"
+            ],
+            "ans": "No work, no plans and no responsibilities at all"
+          }
+        ]
+      }
+    ]
   }
 ]
