@@ -1,5 +1,214 @@
 [
   {
+    "cls": "brain_buffet_20261210",
+    "date": "2026-12-10",
+    "topic": "Back in the Day: Used To vs. Would",
+    "icon": "🕰️",
+    "context": "The last Brain Buffet of 2026. Giovanna took us back to our childhood (films, food, games and places) to learn when to use 'used to' and when to use 'would' for the past.",
+    "situations": [
+      {
+        "icon": "🎬",
+        "title": "A film from your childhood",
+        "context": "The first film that comes to mind when you think of being a kid. For Giovanna, a white Christmas in Home Alone looked strange: in Brazil, Christmas is in summer.",
+        "phrases": [
+          {
+            "en": "back in the day",
+            "es": "en aquellos tiempos"
+          },
+          {
+            "en": "Home Alone",
+            "es": "Solo en casa"
+          },
+          {
+            "en": "The NeverEnding Story",
+            "es": "La historia interminable"
+          },
+          {
+            "en": "What's the first thing that comes to mind?",
+            "es": "¿qué es lo primero que te viene a la cabeza?"
+          }
+        ]
+      },
+      {
+        "icon": "🥣",
+        "title": "Childhood food and games",
+        "context": "Porridge made by mum, croquettes, pisto… and the games we played on the street.",
+        "phrases": [
+          {
+            "en": "porridge",
+            "es": "gachas de avena"
+          },
+          {
+            "en": "a Spanish omelet / potato omelet",
+            "es": "tortilla de patatas"
+          },
+          {
+            "en": "pisto is similar to ratatouille",
+            "es": "el pisto se parece al ratatouille"
+          },
+          {
+            "en": "marbles",
+            "es": "canicas"
+          },
+          {
+            "en": "hopscotch",
+            "es": "la rayuela"
+          }
+        ]
+      },
+      {
+        "icon": "🛝",
+        "title": "A place from your childhood",
+        "context": "The playground in your building, your grandma's house every Sunday, the beach in summer, your hometown.",
+        "phrases": [
+          {
+            "en": "the playground in my building",
+            "es": "el parque infantil de mi edificio"
+          },
+          {
+            "en": "We used to go to my grandma's house every Sunday.",
+            "es": "íbamos a casa de mi abuela todos los domingos"
+          },
+          {
+            "en": "my hometown",
+            "es": "mi pueblo / ciudad natal"
+          },
+          {
+            "en": "newlyweds",
+            "es": "recién casados"
+          }
+        ]
+      },
+      {
+        "icon": "🧗",
+        "title": "Things kids do",
+        "context": "Activities you may or may not have done as a child, and what your parents thought about them.",
+        "phrases": [
+          {
+            "en": "to climb up a rope",
+            "es": "trepar por una cuerda"
+          },
+          {
+            "en": "to place coins on train tracks",
+            "es": "poner monedas en las vías del tren"
+          },
+          {
+            "en": "to jump over obstacles on a bike",
+            "es": "saltar obstáculos en bici"
+          },
+          {
+            "en": "to play with building blocks",
+            "es": "jugar con bloques de construcción"
+          },
+          {
+            "en": "to climb and sit on a house roof",
+            "es": "subirse a un tejado"
+          }
+        ]
+      },
+      {
+        "icon": "⚖️",
+        "title": "Used to or would?",
+        "context": "Both talk about repeated past actions. Only 'used to' works for past states, negatives and questions.",
+        "phrases": [
+          {
+            "en": "She used to climb the trees. / She would climb the trees.",
+            "es": "acción repetida → los dos"
+          },
+          {
+            "en": "I used to have much shorter hair.",
+            "es": "estado → solo used to"
+          },
+          {
+            "en": "He didn't use to ride a bike.",
+            "es": "negativa → solo used to"
+          },
+          {
+            "en": "Did you use to play outside?",
+            "es": "pregunta → solo used to"
+          },
+          {
+            "en": "We would spend our summers playing in the garden.",
+            "es": "would → solo en afirmativa"
+          }
+        ]
+      },
+      {
+        "icon": "🏖️",
+        "title": "Translate the past",
+        "context": "Three sentences in Spanish: is it a past state or a repeated action?",
+        "phrases": [
+          {
+            "en": "I used to live near the beach.",
+            "es": "Antes vivía cerca de la playa."
+          },
+          {
+            "en": "When we were little, we would play on the street every afternoon.",
+            "es": "Cuando éramos pequeños, jugábamos en la calle todas las tardes."
+          },
+          {
+            "en": "I didn't use to like coffee.",
+            "es": "Antes no me gustaba el café."
+          },
+          {
+            "en": "children",
+            "es": "plural de child"
+          }
+        ]
+      },
+      {
+        "icon": "🍦",
+        "title": "Used to, would or both?",
+        "context": "The practice from class, with the answers.",
+        "phrases": [
+          {
+            "en": "Sarah used to be really shy.",
+            "es": "estado → used to"
+          },
+          {
+            "en": "I would chase the dog around the garden for hours.",
+            "es": "acción repetida → los dos"
+          },
+          {
+            "en": "I didn't use to like vanilla ice cream, but now I'm really into it.",
+            "es": "negativa → didn't use to"
+          },
+          {
+            "en": "This restaurant used to have a lot more customers.",
+            "es": "estado → used to"
+          },
+          {
+            "en": "Luca would cycle through the woods on his way to school.",
+            "es": "acción repetida → los dos"
+          }
+        ]
+      },
+      {
+        "icon": "🎄",
+        "title": "See you next year",
+        "context": "Giovanna's last homework of the year: share a childhood story in the feed using 'used to' or 'would'.",
+        "phrases": [
+          {
+            "en": "a hen party / a hen do",
+            "es": "despedida de soltera"
+          },
+          {
+            "en": "It was quite an experience.",
+            "es": "fue toda una experiencia"
+          },
+          {
+            "en": "Make me jealous!",
+            "es": "¡dame envidia!"
+          },
+          {
+            "en": "Merry Christmas and a Happy New Year!",
+            "es": "Feliz Navidad y próspero año nuevo"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "cls": "brain_buffet_20261203",
     "date": "2026-12-03",
     "topic": "The Psychology of Buying Things",
