@@ -34808,7 +34808,237 @@
       {
         "title": "3. Pronunciation Dictation: Minimal Pairs",
         "expanded": false,
-        "content": "The challenge: Kyle says each word twice; you write it with a slash after each one, and send only at the end.\n\n### List 1\n| Word | Spanish | Word | Spanish |\n|---|---|---|---|\n| **ran** | corrió (past of *run*) | **run** | correr |\n| **cat** | gato | **cut** | cortar |\n| **match** | partido, cerilla | **much** | mucho |\n| **sang** | cantó (past of *sing*) | **sung** | cantado (participle) |\n| **hat** | gorro, sombrero | **heart** | corazón |\n\n- **sing → sang → sung** (+ **song**, the noun): *Every day I **sing**, yesterday I **sang**, lately I **have sung** a lot of songs.* ~~Yesterday I sung~~ is wrong.\n- **cut** is not *caught*: /kʌt/ vs. /kɔːt/.\n\n### List 2: short /ɪ/ vs. long /iː/\n| Short /ɪ/ | Spanish | Long /iː/ | Spanish |\n|---|---|---|---|\n| **hit** | golpear | **heat** | calor |\n| **rich** | rico | **reach** | alcanzar |\n| **chip** | chip, patata frita | **cheap** | barato |\n| **live** | vivir | **leave** | irse, marcharse |\n\nThe short /ɪ/ doesn't really exist in Spanish. **Don't eat it**: *it, it, it*.\n\n### List 3: short /ʊ/ vs. long /uː/\n| Short /ʊ/ | Spanish | Long /uː/ | Spanish |\n|---|---|---|---|\n| **full** (F-U-L-L) | lleno | **fool** (F-O-O-L) | tonto (*Don't be a fool.*) |\n| **pull** | tirar | **pool** | piscina |\n| **look** | mirar | **Luke** (L-U-K-E) | Luke (*\"Luke, I am your father.\"*) |\n\n- **crickets** → *los grillos*: the silence when nobody answers.\n- **Canadian English**: Kyle jokes it takes the best of American and British English."
+        "content": "The challenge: Kyle says each word twice; you write it with a slash after each one, and send only at the end.\n\n🎧 Press play, listen to each word and **repeat it out loud** in the pause. Each pair differs by just one sound.\n\n### List 1 — Listen and repeat",
+        "audio_blocks": [
+          {
+            "audio": "assets/classes/english_with_kyle/kyle_20261210/minimal_pairs_list1.mp3",
+            "timings": [
+              [0.0, 1.872],
+              [3.372, 5.244],
+              [6.744, 8.616],
+              [10.116, 11.988],
+              [13.488, 15.36],
+              [16.86, 18.732],
+              [20.232, 22.104],
+              [23.604, 25.476],
+              [26.976, 28.848],
+              [30.348, 32.22]
+            ],
+            "groups": [
+              {
+                "name": "ran · run",
+                "items": [
+                  {
+                    "text": "**ran**",
+                    "speak": "ran",
+                    "secondary": "corrió <i>(past of run)</i>"
+                  },
+                  {
+                    "text": "**run**",
+                    "speak": "run",
+                    "secondary": "correr"
+                  }
+                ]
+              },
+              {
+                "name": "cat · cut",
+                "items": [
+                  {
+                    "text": "**cat**",
+                    "speak": "cat",
+                    "secondary": "gato"
+                  },
+                  {
+                    "text": "**cut**",
+                    "speak": "cut",
+                    "secondary": "cortar"
+                  }
+                ]
+              },
+              {
+                "name": "match · much",
+                "items": [
+                  {
+                    "text": "**match**",
+                    "speak": "match",
+                    "secondary": "partido, cerilla"
+                  },
+                  {
+                    "text": "**much**",
+                    "speak": "much",
+                    "secondary": "mucho"
+                  }
+                ]
+              },
+              {
+                "name": "sang · sung",
+                "items": [
+                  {
+                    "text": "**sang**",
+                    "speak": "sang",
+                    "secondary": "cantó <i>(past of sing)</i>"
+                  },
+                  {
+                    "text": "**sung**",
+                    "speak": "sung",
+                    "secondary": "cantado <i>(participle)</i>"
+                  }
+                ]
+              },
+              {
+                "name": "hat · heart",
+                "items": [
+                  {
+                    "text": "**hat**",
+                    "speak": "hat",
+                    "secondary": "gorro, sombrero"
+                  },
+                  {
+                    "text": "**heart**",
+                    "speak": "heart",
+                    "secondary": "corazón"
+                  }
+                ]
+              }
+            ],
+            "content_after": "\n\n- **sing → sang → sung** (+ **song**, the noun): *Every day I **sing**, yesterday I **sang**, lately I **have sung** a lot of songs.* ~~Yesterday I sung~~ is wrong.\n- **cut** is not *caught*: /kʌt/ vs. /kɔːt/.\n\n### List 2 — Short /ɪ/ vs. long /iː/"
+          },
+          {
+            "audio": "assets/classes/english_with_kyle/kyle_20261210/minimal_pairs_list2.mp3",
+            "timings": [
+              [0.0, 1.872],
+              [3.372, 5.244],
+              [6.744, 8.616],
+              [10.116, 11.988],
+              [13.488, 15.36],
+              [16.86, 18.732],
+              [20.232, 22.104],
+              [23.604, 25.476]
+            ],
+            "groups": [
+              {
+                "name": "hit · heat",
+                "items": [
+                  {
+                    "text": "**hit**",
+                    "speak": "hit",
+                    "secondary": "golpear"
+                  },
+                  {
+                    "text": "**heat**",
+                    "speak": "heat",
+                    "secondary": "calor"
+                  }
+                ]
+              },
+              {
+                "name": "rich · reach",
+                "items": [
+                  {
+                    "text": "**rich**",
+                    "speak": "rich",
+                    "secondary": "rico"
+                  },
+                  {
+                    "text": "**reach**",
+                    "speak": "reach",
+                    "secondary": "alcanzar"
+                  }
+                ]
+              },
+              {
+                "name": "chip · cheap",
+                "items": [
+                  {
+                    "text": "**chip**",
+                    "speak": "chip",
+                    "secondary": "chip, patata frita"
+                  },
+                  {
+                    "text": "**cheap**",
+                    "speak": "cheap",
+                    "secondary": "barato"
+                  }
+                ]
+              },
+              {
+                "name": "live · leave",
+                "items": [
+                  {
+                    "text": "**live**",
+                    "speak": "liv",
+                    "secondary": "vivir <i>(/lɪv/)</i>"
+                  },
+                  {
+                    "text": "**leave**",
+                    "speak": "leave",
+                    "secondary": "irse, marcharse"
+                  }
+                ]
+              }
+            ],
+            "content_after": "\n\nThe short /ɪ/ doesn't really exist in Spanish. **Don't eat it**: *it, it, it*.\n\n### List 3 — Short /ʊ/ vs. long /uː/"
+          },
+          {
+            "audio": "assets/classes/english_with_kyle/kyle_20261210/minimal_pairs_list3.mp3",
+            "timings": [
+              [0.0, 1.872],
+              [3.372, 5.244],
+              [6.744, 8.616],
+              [10.116, 11.988],
+              [13.488, 15.36],
+              [16.86, 18.732]
+            ],
+            "groups": [
+              {
+                "name": "full · fool",
+                "items": [
+                  {
+                    "text": "**full**",
+                    "speak": "full",
+                    "secondary": "lleno"
+                  },
+                  {
+                    "text": "**fool**",
+                    "speak": "fool",
+                    "secondary": "tonto"
+                  }
+                ]
+              },
+              {
+                "name": "pull · pool",
+                "items": [
+                  {
+                    "text": "**pull**",
+                    "speak": "pull",
+                    "secondary": "tirar"
+                  },
+                  {
+                    "text": "**pool**",
+                    "speak": "pool",
+                    "secondary": "piscina"
+                  }
+                ]
+              },
+              {
+                "name": "look · Luke",
+                "items": [
+                  {
+                    "text": "**look**",
+                    "speak": "look",
+                    "secondary": "mirar"
+                  },
+                  {
+                    "text": "**Luke**",
+                    "speak": "Luke",
+                    "secondary": "Luke <i>(the name)</i>"
+                  }
+                ]
+              }
+            ],
+            "content_after": "\n\n- **full** is F-U-L-L, **fool** is F-O-O-L (*Don't be a fool.*), **Luke** is L-U-K-E (*\"Luke, I am your father.\"*).\n- **crickets** → *los grillos*: the silence when nobody answers.\n- **Canadian English**: Kyle jokes it takes the best of American and British English."
+          }
+        ]
       },
       {
         "title": "4. There Are Five of Us (Somos cinco)",
