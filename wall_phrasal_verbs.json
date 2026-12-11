@@ -891,6 +891,19 @@
             "cls": "kyle_20261208"
           }
         ]
+      },
+      {
+        "concept": "Switching off",
+        "es": "apagar",
+        "icon": "💡",
+        "verbs": [
+          {
+            "verb": "turn off",
+            "meaning": "switch off (lights, a machine); separable: turn them off",
+            "example": "Who turned them off? They were already off when I got here.",
+            "cls": "kyle_20261210"
+          }
+        ]
       }
     ]
   },

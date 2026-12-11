@@ -34619,5 +34619,630 @@
         ]
       }
     ]
+  },
+  {
+    "id": "brain_buffet_20261210",
+    "title": "Brain Buffet",
+    "date": "2026-12-10",
+    "topic": "Back in the Day: Used To vs. Would",
+    "teacher": "brain_buffet",
+    "sections": [
+      {
+        "title": "1. Warm-Up: Back in the Day",
+        "expanded": false,
+        "content": "The last Brain Buffet of 2026: back in January. The context is **back in the day** (*en aquellos tiempos*), memories from your childhood.\n\nGive one example from your childhood for each:\n- **a film** → *Home Alone* (*Solo en casa*), *Superman*, *Matilda*, *The NeverEnding Story*, *The Wizard of Oz*\n- **a food** → **porridge** (*gachas de avena*), **croquettes**, **pisto** (similar to *ratatouille*), **potato omelet / Spanish omelet**, **puchero**\n- **a game** → **marbles** (*canicas*), **hopscotch** (*la rayuela*), **parchís**\n- **a place** → the **playground** in my building, my grandma's house, the beach, my **hometown**\n\n**Useful vocabulary:**\n- **a hen party / a hen do** → despedida de soltera\n- **It was quite an experience.** → Fue toda una experiencia.\n- **newlyweds** → recién casados\n- **Make me jealous.** → Dame envidia. (*What's the weather like in Estepona?*)"
+      },
+      {
+        "title": "2. Childhood Activities",
+        "expanded": false,
+        "content": "Repeat out loud:\n- **to climb up a rope** → trepar por una cuerda\n- **to play outside with friends** → jugar fuera con amigos\n- **to place coins on train tracks** → poner monedas en las vías del tren\n- **to jump over obstacles on a bike** → saltar obstáculos en bici\n- **to play with building blocks** → jugar con bloques de construcción\n- **to climb and sit on a house roof** → subirse y sentarse en un tejado\n\n### Think about it\n- Did you ever do these or similar activities as a child? Did you enjoy them?\n- What did your parents think about you doing them?\n- Which of these activities would you enjoy now?\n- What other activities did you often do in your childhood?"
+      },
+      {
+        "title": "3. Used To vs. Would: The Rules",
+        "expanded": false,
+        "content": "### Example sentences\n- *She **used to** climb the trees.*\n- *I **used to** have much shorter hair.*\n- *He **didn't use to** ride a bike.*\n- ***Did** you **use to** play outside with friends?*\n- *My parents **would** encourage me to play with building blocks.*\n- *We **would** spend our summers playing in the garden.*\n\n### The table\n| | used to | would |\n|---|---|---|\n| repeated actions that were true in the past but are not true now | ✅ | ✅ |\n| with **action verbs** (*climb, play, ride, swim*) | ✅ | ✅ |\n| with **stative verbs** (*have, like, be, live*) | ✅ | ❌ |\n| positive form | ✅ | ✅ |\n| negative form | ✅ (*didn't use to*) | ❌ |\n| question form | ✅ (*Did you use to…?*) | ❌ |\n\n### Summary\n- Both **used to** and **would** describe **repeated past actions** (*cosas que pasaban a menudo*).\n- Only **used to** describes **past states** (*algo que era así durante un periodo de tiempo*).\n- **would** usually needs an **established past context** (*when I was a kid…*).\n- With *used to* you don't need *before*: *Antes no me gustaba el café* → **I didn't use to like coffee.**"
+      },
+      {
+        "title": "4. Translate",
+        "expanded": false,
+        "content": "| Spanish | English | Why |\n|---|---|---|\n| Antes vivía cerca de la playa. | **I used to live near the beach.** | a past **state** → only *used to* |\n| Cuando éramos pequeños, jugábamos en la calle todas las tardes. | **When we were little / children, we used to play on the street every afternoon.** / **…we would play outside every afternoon.** | a **repeated action** → both |\n| Antes no me gustaba el café. | **I didn't use to like coffee.** | a **state** and **negative** → only *used to* |\n\n⚠️ The plural of *child* is **children**."
+      },
+      {
+        "title": "5. Practice: Used To, Would or Both?",
+        "expanded": false,
+        "content": "| # | Sentence | Answer | Why |\n|---|---|---|---|\n| a | Sarah ___ be really shy when she was younger. Now she's much more confident. | **used to** | a past state |\n| b | I ___ chase the dog around the garden for hours and never get tired. | **both** | a repeated action |\n| c | I ___ like vanilla ice cream when I was a kid, but now I'm really into it. | **didn't use to** | negative |\n| d | I ___ spend hours practicing dance routines in my bedroom when I was a teenager. | **would** (not *wouldn't*) | *would* only in the positive |\n| e | ___ play video games all night during the school holidays? | **Did you use to** | a question → only *used to* |\n| f | This restaurant ___ have a lot more customers. I wonder what happened. | **used to** | a past state |\n| g | Luca ___ cycle through the woods on his way to school most days. | **both** | a repeated action |\n\n### Last homework of the year\nShare in the feed some funny, nice or loving stories from your past using **used to** or **would**, and tag Giovanna."
+      }
+    ],
+    "tests": [
+      {
+        "title": "Test 1 · Used To vs. Would",
+        "key": "bb_20261210_usedto",
+        "qs": [
+          {
+            "q": "Sarah ___ be really shy when she was younger. Now she's much more confident.",
+            "opts": [
+              "used to",
+              "would",
+              "both are correct",
+              "would use to"
+            ],
+            "ans": "used to"
+          },
+          {
+            "q": "I ___ chase the dog around the garden for hours and never get tired.",
+            "opts": [
+              "only used to",
+              "only would",
+              "used to or would (both)",
+              "didn't use to"
+            ],
+            "ans": "used to or would (both)"
+          },
+          {
+            "q": "I ___ like vanilla ice cream when I was a kid, but now I'm really into it.",
+            "opts": [
+              "wouldn't",
+              "didn't use to",
+              "didn't used to",
+              "used not"
+            ],
+            "ans": "didn't use to"
+          },
+          {
+            "q": "___ play video games all night during the school holidays?",
+            "opts": [
+              "Would you",
+              "Did you use to",
+              "Did you used to",
+              "Used you to"
+            ],
+            "ans": "Did you use to"
+          },
+          {
+            "q": "This restaurant ___ have a lot more customers. I wonder what happened.",
+            "opts": [
+              "would",
+              "used to",
+              "both are correct",
+              "was used to"
+            ],
+            "ans": "used to"
+          },
+          {
+            "q": "Which can we NOT use with stative verbs like 'have' or 'like'?",
+            "opts": [
+              "used to",
+              "would",
+              "both can be used",
+              "neither can be used"
+            ],
+            "ans": "would"
+          },
+          {
+            "q": "Which sentence is correct?",
+            "opts": [
+              "I wouldn't spend hours dancing.",
+              "I would spend hours practicing dance routines.",
+              "Would you play outside as a kid?",
+              "I would like coffee when I was young."
+            ],
+            "ans": "I would spend hours practicing dance routines."
+          }
+        ]
+      },
+      {
+        "title": "Test 2 · Back in the Day: Translate",
+        "key": "bb_20261210_translate",
+        "qs": [
+          {
+            "q": "\"Antes vivía cerca de la playa.\"",
+            "opts": [
+              "I would live near the beach.",
+              "I used to live near the beach.",
+              "Before I lived near the beach used to.",
+              "I use to live near the beach."
+            ],
+            "ans": "I used to live near the beach."
+          },
+          {
+            "q": "\"Antes no me gustaba el café.\"",
+            "opts": [
+              "I wouldn't like coffee.",
+              "Before I didn't used to like coffee.",
+              "I didn't use to like coffee.",
+              "I used to not liking coffee."
+            ],
+            "ans": "I didn't use to like coffee."
+          },
+          {
+            "q": "\"Cuando éramos pequeños, jugábamos en la calle todas las tardes.\"",
+            "opts": [
+              "When we were childs, we would play on the street every afternoon.",
+              "When we were little, we used to play on the street every afternoon.",
+              "When we were little, we use to play on the street every afternoon.",
+              "When we used to be little, we would played on the street."
+            ],
+            "ans": "When we were little, we used to play on the street every afternoon."
+          },
+          {
+            "q": "\"Despedida de soltera\" is…",
+            "opts": [
+              "a stag night",
+              "a hen party / hen do",
+              "a bridal shower",
+              "a wedding reception"
+            ],
+            "ans": "a hen party / hen do"
+          },
+          {
+            "q": "\"Canicas\" (the game) is…",
+            "opts": [
+              "marbles",
+              "hopscotch",
+              "building blocks",
+              "dominoes"
+            ],
+            "ans": "marbles"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kyle_20261210",
+    "title": "English with Kyle",
+    "date": "2026-12-10",
+    "topic": "Pronunciation Dictation / Present Perfect with For & Since / There Are Five of Us",
+    "teacher": "kyle",
+    "sections": [
+      {
+        "title": "1. Warm-Up Translations: The Lights Are Off",
+        "expanded": true,
+        "content": "| Spanish | English |\n|---|---|\n| Las luces están apagadas. | **The lights are off.** |\n| ¿Quién las apagó? | **Who turned them off?** |\n| Ya estaban apagadas cuando llegué aquí. | **They were already off when I got here.** |\n| ¿Se han mandado ya las cartas? | **Have the letters been sent yet?** |\n\n- *Están apagadas* → just **they're off**. No need for ~~they're turned off~~.\n- **turn off** is a **separable** phrasal verb: *turn off the lights* / *turn the lights off*. With a pronoun, the pronoun goes **in the middle**: **turn them off**, never ~~turn off them~~.\n\n### Kyle's advice: master the bones first\nMaster the **present simple**, the **simple past** and the **present perfect**, the transitions between them, and about **70 irregular verbs**. That covers 90–95% of the language: it's **the bulk** (*lo principal*). Vocabulary is the easy part, *adding meat on the bones*.\n- **like a broken record** → como un disco rayado (repeating the same thing)"
+      },
+      {
+        "title": "2. Present Perfect with For & Since (Estoy aquí desde hace…)",
+        "expanded": false,
+        "content": "In Spanish we use the **present** for *desde / desde hace*: *Estoy aquí desde hace cinco minutos*. In English you need the **present perfect**: ~~I'm here since five minutes ago~~ → **I've been here for five minutes.**\n\n- **for** + a period of time (*desde hace*): *for five minutes, for 10 years*\n- **since** + a moment (*desde*): *since 8 o'clock, since 2004, since I came here*\n\n### Now → since when?\n| Spanish | English |\n|---|---|\n| Estoy aquí. | **I'm here.** |\n| Estoy aquí desde hace cinco minutos. | **I've been here for five minutes.** |\n| Es azul. | **It's blue.** |\n| Es azul desde que fundamos la compañía. | **It's been blue since we founded the company.** |\n| La conozco. | **I know her.** |\n| La conozco desde que vine aquí. | **I've known her since I came here.** |\n| Ella está allí. | **She's there.** |\n| Está ahí desde esta mañana. | **She's been there since this morning.** |\n| Conduzco coches de carrera. | **I drive race cars.** |\n| Conduzco coches de carrera desde que tenía 18 años. | **I've been driving race cars since I was 18.** / **I've driven race cars since I was 18.** |\n\n### Simple or continuous?\nThe **present perfect continuous** (*have been + -ing*) needs two things:\n1. an **action verb** (*drive, hold, look, talk*)\n2. the idea that the action **continues into the future** (quite subjective)\n\n**Stative verbs** like *know* never take *-ing*: ~~I've been knowing her~~ → **I've known her since I came here.**\n- *I'm holding my pen. → I've been holding my pen for 10 seconds.*\n- *I know the password. → I've known it for a long time.*\n\n⚠️ Kyle's point: people spend a lot of time on *present perfect vs. simple past*, but **present perfect vs. present simple** is just as important."
+      },
+      {
+        "title": "3. Pronunciation Dictation: Minimal Pairs",
+        "expanded": false,
+        "content": "The challenge: Kyle says each word twice; you write it with a slash after each one, and send only at the end.\n\n### List 1\n| Word | Spanish | Word | Spanish |\n|---|---|---|---|\n| **ran** | corrió (past of *run*) | **run** | correr |\n| **cat** | gato | **cut** | cortar |\n| **match** | partido, cerilla | **much** | mucho |\n| **sang** | cantó (past of *sing*) | **sung** | cantado (participle) |\n| **hat** | gorro, sombrero | **heart** | corazón |\n\n- **sing → sang → sung** (+ **song**, the noun): *Every day I **sing**, yesterday I **sang**, lately I **have sung** a lot of songs.* ~~Yesterday I sung~~ is wrong.\n- **cut** is not *caught*: /kʌt/ vs. /kɔːt/.\n\n### List 2: short /ɪ/ vs. long /iː/\n| Short /ɪ/ | Spanish | Long /iː/ | Spanish |\n|---|---|---|---|\n| **hit** | golpear | **heat** | calor |\n| **rich** | rico | **reach** | alcanzar |\n| **chip** | chip, patata frita | **cheap** | barato |\n| **live** | vivir | **leave** | irse, marcharse |\n\nThe short /ɪ/ doesn't really exist in Spanish. **Don't eat it**: *it, it, it*.\n\n### List 3: short /ʊ/ vs. long /uː/\n| Short /ʊ/ | Spanish | Long /uː/ | Spanish |\n|---|---|---|---|\n| **full** (F-U-L-L) | lleno | **fool** (F-O-O-L) | tonto (*Don't be a fool.*) |\n| **pull** | tirar | **pool** | piscina |\n| **look** | mirar | **Luke** (L-U-K-E) | Luke (*\"Luke, I am your father.\"*) |\n\n- **crickets** → *los grillos*: the silence when nobody answers.\n- **Canadian English**: Kyle jokes it takes the best of American and British English."
+      },
+      {
+        "title": "4. There Are Five of Us (Somos cinco)",
+        "expanded": false,
+        "content": "A very common mistake, even at a high level: *Somos cinco* is **not** ~~We are five~~. Use **there + be** (in the right tense) **+ number + of us / of you / of them**.\n\n| Spanish | English |\n|---|---|\n| Somos cinco. | **There are five of us.** |\n| Somos seis. | **There are six of us.** |\n| Eran diez. | **There were ten of them.** |\n| Éramos cuatro. | **There were four of us.** |\n| Son dos (coches). | **There are two of them.** |\n| Seremos cinco. | **There will be five of us.** |\n| Serán tres. | **There will be three of them.** |\n| ¿Cuántos son? | **How many of them are there?** |\n| ¿Cuántos sois? | **How many of you are there?** |\n| ¿Cuántos erais? | **How many of you were there?** |\n| ¿Cuántos serán? | **How many of them will there be?** |\n| ¿Cuántos seréis? | **How many of you will there be?** |\n\n- *We are people, we are students*, but **there are five of us**.\n- ⚠️ *How many of you were there?* ~~were there be~~: you've already used the verb *to be*.\n\n### Real English\nDoing it in class after 19 examples is one thing; doing it at work after a week is another:\n> *How many of you are there?* — *There are 15 of us. There were going to be 14 of us, but my boss decided to come too.*"
+      },
+      {
+        "title": "5. It All Depends on My Boss",
+        "expanded": false,
+        "content": "*Todo depende de mi jefe* → **It all depends on my boss.** / **Everything depends on my boss.**\n\n- You need **it all** or **everything**: ~~All depends on…~~ ✗\n- Always **depends** (with **-s**) + **on**: ~~depends from~~ / ~~depends of~~ ✗\n- *It depends on who you ask · It depends on the budget · It depends on the weather.*"
+      }
+    ],
+    "tests": [
+      {
+        "title": "Test 1 · Warm-Up Translations",
+        "key": "kyle_20261210_warmup",
+        "qs": [
+          {
+            "q": "\"Las luces están apagadas.\"",
+            "opts": [
+              "The lights are off.",
+              "The lights are turned off them.",
+              "The lights is off.",
+              "The lights are out off."
+            ],
+            "ans": "The lights are off."
+          },
+          {
+            "q": "\"¿Quién las apagó?\"",
+            "opts": [
+              "Who turned off them?",
+              "Who turned them off?",
+              "Who did turn off them?",
+              "Who them turned off?"
+            ],
+            "ans": "Who turned them off?"
+          },
+          {
+            "q": "\"Ya estaban apagadas cuando llegué aquí.\"",
+            "opts": [
+              "They were already off when I got here.",
+              "They already were off when I have got here.",
+              "They have been already off when I got here.",
+              "They were yet off when I got here."
+            ],
+            "ans": "They were already off when I got here."
+          },
+          {
+            "q": "\"¿Se han mandado ya las cartas?\"",
+            "opts": [
+              "Have the letters sent yet?",
+              "Have the letters been sent yet?",
+              "Were the letters already sent yet?",
+              "Has been sent the letters yet?"
+            ],
+            "ans": "Have the letters been sent yet?"
+          },
+          {
+            "q": "\"Estoy aquí desde hace cinco minutos.\"",
+            "opts": [
+              "I'm here since five minutes.",
+              "I'm here for five minutes.",
+              "I've been here for five minutes.",
+              "I've been here since five minutes."
+            ],
+            "ans": "I've been here for five minutes."
+          },
+          {
+            "q": "\"Somos cinco.\"",
+            "opts": [
+              "We are five.",
+              "There are five of us.",
+              "We are five of us.",
+              "There is five of us."
+            ],
+            "ans": "There are five of us."
+          }
+        ]
+      },
+      {
+        "title": "Test 2 · Present Perfect with For & Since",
+        "key": "kyle_20261210_forsince",
+        "qs": [
+          {
+            "q": "\"La conozco desde que vine aquí.\"",
+            "opts": [
+              "I know her since I came here.",
+              "I've been knowing her since I came here.",
+              "I've known her since I came here.",
+              "I've known her for I came here."
+            ],
+            "ans": "I've known her since I came here."
+          },
+          {
+            "q": "\"Es azul desde que fundamos la compañía.\"",
+            "opts": [
+              "It's blue since we founded the company.",
+              "It's been blue since we founded the company.",
+              "It's been blue for we founded the company.",
+              "It was blue since we founded the company."
+            ],
+            "ans": "It's been blue since we founded the company."
+          },
+          {
+            "q": "\"Está ahí desde esta mañana.\"",
+            "opts": [
+              "She's there since this morning.",
+              "She's been there for this morning.",
+              "She's been there since this morning.",
+              "She was there since this morning."
+            ],
+            "ans": "She's been there since this morning."
+          },
+          {
+            "q": "\"Conduzco coches de carrera desde que tenía 18 años.\" Which answer is correct?",
+            "opts": [
+              "I drive race cars since I was 18.",
+              "I've been driving race cars since I was 18.",
+              "I'm driving race cars since I was 18.",
+              "I've been driving race cars for I was 18."
+            ],
+            "ans": "I've been driving race cars since I was 18."
+          },
+          {
+            "q": "Why is 'I've been knowing her' wrong?",
+            "opts": [
+              "Because 'know' is a stative verb, not an action verb",
+              "Because 'since' needs the simple past",
+              "Because 'been' is never used with 'her'",
+              "Because it needs 'for'"
+            ],
+            "ans": "Because 'know' is a stative verb, not an action verb"
+          },
+          {
+            "q": "Complete: 'I've known Elisa ___ maybe three years.'",
+            "opts": [
+              "since",
+              "for",
+              "during",
+              "ago"
+            ],
+            "ans": "for"
+          },
+          {
+            "q": "Complete: 'I've been here ___ 8 o'clock.'",
+            "opts": [
+              "for",
+              "since",
+              "during",
+              "from"
+            ],
+            "ans": "since"
+          }
+        ]
+      },
+      {
+        "title": "Test 3 · Pronunciation Dictation",
+        "key": "kyle_20261210_dictation",
+        "qs": [
+          {
+            "q": "Which word means 'cortar'?",
+            "opts": [
+              "cat",
+              "cut",
+              "caught",
+              "cart"
+            ],
+            "ans": "cut"
+          },
+          {
+            "q": "Which word means 'barato'?",
+            "opts": [
+              "chip",
+              "cheap",
+              "chop",
+              "ship"
+            ],
+            "ans": "cheap"
+          },
+          {
+            "q": "Which word means 'alcanzar'?",
+            "opts": [
+              "rich",
+              "reach",
+              "rice",
+              "ridge"
+            ],
+            "ans": "reach"
+          },
+          {
+            "q": "Which word means 'irse, marcharse'?",
+            "opts": [
+              "live",
+              "leave",
+              "love",
+              "life"
+            ],
+            "ans": "leave"
+          },
+          {
+            "q": "Which word means 'piscina'?",
+            "opts": [
+              "pull",
+              "pool",
+              "Paul",
+              "pole"
+            ],
+            "ans": "pool"
+          },
+          {
+            "q": "Which word means 'lleno'?",
+            "opts": [
+              "fool",
+              "full",
+              "fall",
+              "fill"
+            ],
+            "ans": "full"
+          },
+          {
+            "q": "'Lately I have ___ a lot of songs.'",
+            "opts": [
+              "sang",
+              "sung",
+              "sing",
+              "song"
+            ],
+            "ans": "sung"
+          },
+          {
+            "q": "'Yesterday I ___ two songs.'",
+            "opts": [
+              "sung",
+              "sang",
+              "song",
+              "singed"
+            ],
+            "ans": "sang"
+          },
+          {
+            "q": "Which word means 'corazón'?",
+            "opts": [
+              "hat",
+              "heart",
+              "hurt",
+              "hot"
+            ],
+            "ans": "heart"
+          }
+        ]
+      },
+      {
+        "title": "Test 4 · There Are Five of Us & It Depends On",
+        "key": "kyle_20261210_ofus",
+        "qs": [
+          {
+            "q": "\"Eran diez.\"",
+            "opts": [
+              "They were ten.",
+              "There were ten of them.",
+              "There was ten of them.",
+              "It were ten."
+            ],
+            "ans": "There were ten of them."
+          },
+          {
+            "q": "\"Éramos cuatro.\"",
+            "opts": [
+              "We were four.",
+              "There were four of us.",
+              "There were four of them.",
+              "We were four of us."
+            ],
+            "ans": "There were four of us."
+          },
+          {
+            "q": "\"Seremos cinco.\"",
+            "opts": [
+              "We will be five.",
+              "There will be five of us.",
+              "There will five of us.",
+              "There are going five of us."
+            ],
+            "ans": "There will be five of us."
+          },
+          {
+            "q": "\"¿Cuántos sois?\"",
+            "opts": [
+              "How many are you?",
+              "How many of you are there?",
+              "How many of you there are?",
+              "How many you are?"
+            ],
+            "ans": "How many of you are there?"
+          },
+          {
+            "q": "\"¿Cuántos erais?\"",
+            "opts": [
+              "How many of you were there be?",
+              "How many of you were there?",
+              "How many were you?",
+              "How many of you there were?"
+            ],
+            "ans": "How many of you were there?"
+          },
+          {
+            "q": "\"Todo depende de mi jefe.\"",
+            "opts": [
+              "All depends on my boss.",
+              "It all depends from my boss.",
+              "It all depends on my boss.",
+              "It all depend on my boss."
+            ],
+            "ans": "It all depends on my boss."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "natural_20261211",
+    "title": "Natural English",
+    "date": "2026-12-11",
+    "topic": "To Wrap My Head Around / Easier Said Than Done / To Get the Hang Of",
+    "teacher": "natural",
+    "sections": [
+      {
+        "title": "1. Discussion: Natural vs. Robotic English",
+        "expanded": false,
+        "content": "Friday's class focuses on little touches that help you sound **more natural**, more like a native speaker. Book English is correct, but it can sound **academic**, **too rigid** or **robotic**, as if you were **reading a script**.\n\n- **bookish** describes a **person** who loves reading and studying, not the language. Language can be **too academic**.\n- Learning English on paper first and speaking later takes much longer, and in the end you sound like you're reading a text. *It's the system, not you.*\n- Julia's comparison: memorising the parts of a bicycle for 17 years without ever riding one.\n- **AI translation apps** are very useful (e.g. travelling in China), but people will keep learning English because making friends or telling a joke through an app isn't the same.\n\n**Useful vocabulary:**\n- **to tackle a problem** → abordar un problema\n- **Fingers crossed.** → Crucemos los dedos.\n- **skeptical** → escéptico\n- **a bit chilly** → un poco fresco"
+      },
+      {
+        "title": "2. I Can't Wrap My Head Around It",
+        "expanded": false,
+        "content": "When you can't **see the logic** behind something (*no le encuentro la lógica, no lo puedo entender*). *That's difficult to understand* is correct but sounds robotic.\n\n**can't wrap + my / your / his / her / our / their + head around + something**\n\n- *My neighbour is selling everything to become a professional dancer. **I can't wrap my head around it.***\n- *I can't wrap my head around his decision / this situation / the results / his mindset.*\n\n### Rephrase\n| Basic | Natural |\n|---|---|\n| I can't understand the concept. | **I can't wrap my head around the concept.** |\n| I can't understand the new system. | **I can't wrap my head around the new system.** |\n| She can't understand this situation. | **She can't wrap her head around this situation.** |\n\n⚠️ Change the possessive: *she → **her** head*.\n\n### Other options from class\n- **I don't get it.** → No lo pillo. (simple, very common)\n- **I'm not following you.** → No te sigo."
+      },
+      {
+        "title": "3. Easier Said Than Done",
+        "expanded": false,
+        "content": "When something is **difficult to do**. In Spanish: *Es muy fácil decirlo* / *Del dicho al hecho hay mucho trecho*. Literally *más fácil dicho que hecho*: **easier said than done** (no *it*).\n\n| Basic | Natural |\n|---|---|\n| You can do it like this. — That's difficult to do. | You can do it like this. — **Easier said than done.** |\n| That's difficult to do. I don't have enough time. | **Easier said than done.** I don't have enough time. |\n| Just relax. — That's difficult to do. | Just relax. — **Easier said than done.** |\n| Explaining it is easy, but doing it is difficult. | Explaining it is easy, but **it's easier said than done.** |\n\n- **Actions speak louder than words.** → similar idea, but not the same: *Los hechos valen más que mil palabras.*"
+      },
+      {
+        "title": "4. I'm Getting the Hang of It",
+        "expanded": false,
+        "content": "When something was difficult at first but it's getting easier: *le estoy pillando el tranquillo / el truco*.\n\n**get the hang of + noun / verb-ing**: after *of*, a verb takes **-ing**.\n\n- *I'm starting to learn how to drive.* → **I'm getting the hang of driving.**\n- *Are you getting the hang of the classes?* — *Yeah, I'm getting the hang of the classes.*\n- *Can you get the hang of the exercise?* — *Yeah, I can get the hang of the exercise.*\n- *Did you get the hang of the program?* — *Yeah, I got the hang of the program.*\n- *Are you getting the hang of connecting to the classes?* — *Yeah, I'm getting the hang of it.*\n- *Is it easy to get the hang of English?* — *Yeah, it's easy to get the hang of learning English.*\n\n### Similar, but not the same\n- **I'm getting there.** → Estoy en ello (I'm close to finishing).\n- **I get the gist.** → Pillo la idea general.\n- **I'm catching up.** → Me estoy poniendo al día / al ritmo.\n- **get a grip on** exists, but **get the hang of** is far more common.\n\n### How to practise\nLearn these expressions **as a pack**, like a little song, and repeat them out loud with many different examples: *I'm getting the hang of cooking, of driving, of learning English…*"
+      }
+    ],
+    "tests": [
+      {
+        "title": "Test · Wrap My Head Around, Easier Said Than Done, Get the Hang Of",
+        "key": "natural_20261211_expressions",
+        "qs": [
+          {
+            "q": "Natural way to say 'I can't understand the concept':",
+            "opts": [
+              "I can't wrap my head around the concept.",
+              "I can't wrap the concept around my head.",
+              "I can't wrap my mind the concept.",
+              "The concept is very difficult to understand for me."
+            ],
+            "ans": "I can't wrap my head around the concept."
+          },
+          {
+            "q": "'She can't understand this situation.' →",
+            "opts": [
+              "She can't wrap my head around this situation.",
+              "She can't wrap her head around this situation.",
+              "She can't wrap his head around this situation.",
+              "She can't wrap her head this situation."
+            ],
+            "ans": "She can't wrap her head around this situation."
+          },
+          {
+            "q": "'Just relax.' — '___' (it's difficult to do)",
+            "opts": [
+              "Easier said than done.",
+              "Easier said it than done it.",
+              "More easy said than done.",
+              "Easy to say, done hard."
+            ],
+            "ans": "Easier said than done."
+          },
+          {
+            "q": "'Del dicho al hecho hay mucho trecho' is closest to…",
+            "opts": [
+              "Actions speak louder than words.",
+              "Easier said than done.",
+              "I'm getting the hang of it.",
+              "I don't get it."
+            ],
+            "ans": "Easier said than done."
+          },
+          {
+            "q": "'I'm starting to learn how to drive.' → I'm getting the hang of ___.",
+            "opts": [
+              "to drive",
+              "drive",
+              "driving",
+              "drove"
+            ],
+            "ans": "driving"
+          },
+          {
+            "q": "'Le estoy pillando el tranquillo' →",
+            "opts": [
+              "I'm getting the gist.",
+              "I'm getting the hang of it.",
+              "I'm catching up.",
+              "I'm getting there."
+            ],
+            "ans": "I'm getting the hang of it."
+          },
+          {
+            "q": "'I don't get it' means…",
+            "opts": [
+              "No lo tengo",
+              "No lo pillo",
+              "No lo consigo",
+              "No me llega"
+            ],
+            "ans": "No lo pillo"
+          },
+          {
+            "q": "Which adjective describes a PERSON who loves reading and studying?",
+            "opts": [
+              "robotic",
+              "bookish",
+              "academic",
+              "rigid"
+            ],
+            "ans": "bookish"
+          }
+        ]
+      }
+    ]
   }
 ]
