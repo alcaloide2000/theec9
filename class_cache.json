@@ -34803,7 +34803,102 @@
       {
         "title": "2. Present Perfect with For & Since (Estoy aquí desde hace…)",
         "expanded": false,
-        "content": "In Spanish we use the **present** for *desde / desde hace*: *Estoy aquí desde hace cinco minutos*. In English you need the **present perfect**: ~~I'm here since five minutes ago~~ → **I've been here for five minutes.**\n\n- **for** + a period of time (*desde hace*): *for five minutes, for 10 years*\n- **since** + a moment (*desde*): *since 8 o'clock, since 2004, since I came here*\n\n### Now → since when?\n| Spanish | English |\n|---|---|\n| Estoy aquí. | **I'm here.** |\n| Estoy aquí desde hace cinco minutos. | **I've been here for five minutes.** |\n| Es azul. | **It's blue.** |\n| Es azul desde que fundamos la compañía. | **It's been blue since we founded the company.** |\n| La conozco. | **I know her.** |\n| La conozco desde que vine aquí. | **I've known her since I came here.** |\n| Ella está allí. | **She's there.** |\n| Está ahí desde esta mañana. | **She's been there since this morning.** |\n| Conduzco coches de carrera. | **I drive race cars.** |\n| Conduzco coches de carrera desde que tenía 18 años. | **I've been driving race cars since I was 18.** / **I've driven race cars since I was 18.** |\n\n### Simple or continuous?\nThe **present perfect continuous** (*have been + -ing*) needs two things:\n1. an **action verb** (*drive, hold, look, talk*)\n2. the idea that the action **continues into the future** (quite subjective)\n\n**Stative verbs** like *know* never take *-ing*: ~~I've been knowing her~~ → **I've known her since I came here.**\n- *I'm holding my pen. → I've been holding my pen for 10 seconds.*\n- *I know the password. → I've known it for a long time.*\n\n⚠️ Kyle's point: people spend a lot of time on *present perfect vs. simple past*, but **present perfect vs. present simple** is just as important."
+        "content": "In Spanish we use the **present** for *desde / desde hace*: *Estoy aquí desde hace cinco minutos*. In English you need the **present perfect**: ~~I'm here since five minutes ago~~ → **I've been here for five minutes.**\n\n- **for** + a period of time (*desde hace*): *for five minutes, for 10 years*\n- **since** + a moment (*desde*): *since 8 o'clock, since 2004, since I came here*\n\n### Now → since when?\n🎧 Listen to the sentence about *now*, say the *since when?* version yourself in the pause, then check it against the audio.",
+        "audio_blocks": [
+          {
+            "audio": "assets/classes/english_with_kyle/kyle_20261210/now_since_when.mp3",
+            "timings": [
+              [0.0, 1.872],
+              [6.872, 9.392],
+              [11.892, 13.764],
+              [18.764, 21.764],
+              [24.264, 26.136],
+              [31.136, 33.776],
+              [36.276, 38.148],
+              [43.148, 45.572],
+              [48.072, 50.424],
+              [55.424, 62.312]
+            ],
+            "groups": [
+              {
+                "name": "I'm here",
+                "items": [
+                  {
+                    "text": "**I'm here.**",
+                    "speak": "I'm here.",
+                    "secondary": "Now · <i>Estoy aquí.</i>"
+                  },
+                  {
+                    "text": "**I've been here for five minutes.**",
+                    "speak": "I've been here for five minutes.",
+                    "secondary": "Since when? · <i>Estoy aquí desde hace cinco minutos.</i>"
+                  }
+                ]
+              },
+              {
+                "name": "It's blue",
+                "items": [
+                  {
+                    "text": "**It's blue.**",
+                    "speak": "It's blue.",
+                    "secondary": "Now · <i>Es azul.</i>"
+                  },
+                  {
+                    "text": "**It's been blue since we founded the company.**",
+                    "speak": "It's been blue since we founded the company.",
+                    "secondary": "Since when? · <i>Es azul desde que fundamos la compañía.</i>"
+                  }
+                ]
+              },
+              {
+                "name": "I know her",
+                "items": [
+                  {
+                    "text": "**I know her.**",
+                    "speak": "I know her.",
+                    "secondary": "Now · <i>La conozco.</i>"
+                  },
+                  {
+                    "text": "**I've known her since I came here.**",
+                    "speak": "I've known her since I came here.",
+                    "secondary": "Since when? · <i>La conozco desde que vine aquí.</i>"
+                  }
+                ]
+              },
+              {
+                "name": "She's there",
+                "items": [
+                  {
+                    "text": "**She's there.**",
+                    "speak": "She's there.",
+                    "secondary": "Now · <i>Ella está allí.</i>"
+                  },
+                  {
+                    "text": "**She's been there since this morning.**",
+                    "speak": "She's been there since this morning.",
+                    "secondary": "Since when? · <i>Está ahí desde esta mañana.</i>"
+                  }
+                ]
+              },
+              {
+                "name": "I drive race cars",
+                "items": [
+                  {
+                    "text": "**I drive race cars.**",
+                    "speak": "I drive race cars.",
+                    "secondary": "Now · <i>Conduzco coches de carrera.</i>"
+                  },
+                  {
+                    "text": "**I've been driving race cars since I was 18.** / **I've driven race cars since I was 18.**",
+                    "speak": "I've been driving race cars since I was eighteen. I've driven race cars since I was eighteen.",
+                    "secondary": "Since when? · <i>Conduzco coches de carrera desde que tenía 18 años.</i>"
+                  }
+                ]
+              }
+            ],
+            "content_after": "\n\n### Simple or continuous?\nThe **present perfect continuous** (*have been + -ing*) needs two things:\n1. an **action verb** (*drive, hold, look, talk*)\n2. the idea that the action **continues into the future** (quite subjective)\n\n**Stative verbs** like *know* never take *-ing*: ~~I've been knowing her~~ → **I've known her since I came here.**\n- *I'm holding my pen. → I've been holding my pen for 10 seconds.*\n- *I know the password. → I've known it for a long time.*\n\n⚠️ Kyle's point: people spend a lot of time on *present perfect vs. simple past*, but **present perfect vs. present simple** is just as important."
+          }
+        ]
       },
       {
         "title": "3. Pronunciation Dictation: Minimal Pairs",
