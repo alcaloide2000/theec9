@@ -268,9 +268,111 @@ def _scroll_to_anchor(text):
     st.html(script, unsafe_allow_javascript=True)
 
 
+_TRAINER_TEACHERS = {"kyle": "Kyle", "kyle_podcast": "Kyle", "julia": "Julia",
+                     "juls": "Juls", "brain_buffet": "Giovanna"}
+_TRAINER_MAX_CHARS = 1500
+
+
+def _trainer_plain(text):
+    """Markdown/HTML fragment → plain text (wrong forms in ~~…~~ are dropped)."""
+    text = re.sub(r"~~.*?~~", "", text)
+    text = re.sub(r"<[^>]+>", "", text)
+    text = re.sub(r"[*_`#>]", "", text)
+    return re.sub(r"\s+", " ", text).strip(" -·")
+
+
+def _trainer_key_sentences(cls):
+    """Key sentences of a class, taken from each section in turn so every topic gets some."""
+    per_section, seen = [], []
+    for sec in cls.get("sections", []):
+        rows, phrases = [], []
+        blocks = [sec.get("content", "")]
+        for block in sec.get("audio_blocks", []):
+            for group in block.get("groups", []):
+                for item in group.get("items", []):
+                    phrases.append(item.get("text", ""))
+            blocks.append(block.get("content_after", ""))
+        for md in blocks:
+            lines = md.splitlines()
+            for i, line in enumerate(lines):
+                if not line.strip().startswith("|"):
+                    continue
+                if re.fullmatch(r"\s*\|[\s:|-]+\|?\s*", line):
+                    continue  # separator row
+                if i + 1 < len(lines) and re.fullmatch(r"\s*\|[\s:|-]+\|?\s*", lines[i + 1]):
+                    continue  # header row
+                cells = [_trainer_plain(c) for c in line.strip().strip("|").split("|")]
+                cells = [c for c in cells if c]
+                if len(cells) >= 2:
+                    rows.append(" = ".join(cells))
+            phrases.extend(re.findall(r"\*\*(.+?)\*\*", re.sub(r"~~.*?~~", "", md)))
+        phrases = [_trainer_plain(p) for p in phrases]
+        picked = []
+        for s in rows + [p for p in phrases if len(p.split()) >= 3 and p[-1] in ".?!"]:
+            if not any(s.lower() in t for t in seen):  # skip repeats of a table row
+                seen.append(s.lower())
+                picked.append(s)
+        per_section.append(picked)
+    out = []
+    for i in range(max(map(len, per_section), default=0)):
+        out.extend(sec[i] for sec in per_section if i < len(sec))
+    return out
+
+
+def _trainer_message(cls):
+    teacher = _TRAINER_TEACHERS.get(cls.get("teacher", "kyle"))
+    who = f"{cls['title']} with {teacher}" if teacher and teacher not in cls["title"] else cls["title"]
+    topics = "; ".join(re.sub(r"^\d+\.\s*", "", s["title"]) for s in cls.get("sections", []))
+    head = ("You are my English teacher. Here is a class from The English Collective:\n"
+            f"{who}, {cls['date']}: {cls['topic']}\n"
+            f"Topics: {topics}\nKey sentences:\n")
+    tail = ("\nQuiz me on this class one question at a time. Give me a sentence in Spanish, "
+            "wait for my English answer, then correct me and explain each mistake in one short line.")
+    body = ""
+    for s in _trainer_key_sentences(cls):
+        line = f"- {s}\n"
+        if len(head) + len(body) + len(line) + len(tail) > _TRAINER_MAX_CHARS:
+            break
+        body += line
+    return (head + body.rstrip("\n") + tail)[:_TRAINER_MAX_CHARS]
+
+
+_TRAINER_LINKS = [  # (name, chat URL that takes ?q=, icon in assets/ai_icons/)
+    ("Claude", "https://claude.ai/new?q=", "claude.svg"),
+    ("ChatGPT", "https://chatgpt.com/?q=", "chatgpt.svg"),
+]
+
+
+def _render_trainer_links(message):
+    """'Practise with your personal trAIner' + one link button per AI, with its icon."""
+    q = urllib.parse.quote(message)
+    links = "".join(
+        f'<a href="{html.escape(url + q)}" target="_blank" rel="noopener" '
+        'style="display:inline-flex;align-items:center;gap:8px;padding:6px 14px;'
+        'border:1px solid #002462;border-radius:8px;background:#fff;color:#002462;'
+        'font-weight:600;text-decoration:none;">'
+        f'<img src="{_media_src(BASE_PATH / "assets" / "ai_icons" / icon, "image/svg+xml")}" '
+        f'alt="" width="20" height="20">{name}</a>'
+        for name, url, icon in _TRAINER_LINKS
+    )
+    trainer_icon = _media_src(BASE_PATH / "assets" / "ai_icons" / "trainer.svg", "image/svg+xml")
+    st.markdown(
+        '<div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;'
+        "font-family:'Poppins','Source Sans Pro',sans-serif;\">"
+        '<span style="display:inline-flex;align-items:center;gap:10px;'
+        'font-size:1.3rem;font-weight:600;">'
+        f'<img src="{trainer_icon}" alt="" width="40" height="40">'
+        '<span>Practise with your personal tr'
+        '<span style="color:#E80000;font-weight:800;font-size:1.2em;">AI</span>'
+        f"ner:</span></span>{links}</div>",
+        unsafe_allow_html=True,
+    )
+
+
 def _render_class(cls, header=None):
     st.subheader(header or f"CLASS — {cls['title']}")
     st.markdown(f"**{cls['date']}** · {cls['topic']}")
+    _render_trainer_links(_trainer_message(cls))
     st.divider()
 
     deep_link = st.session_state.pop("_deep_link", None)
