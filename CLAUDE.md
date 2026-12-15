@@ -32,6 +32,7 @@ streamlit run app.py --server.port=8501
 | `requirements.txt` | `streamlit`, `pandas`, `gTTS`, `openpyxl` |
 | `assets/profilepictures/` | Circular avatar images shown in tab labels (`kyle.jpg`, `julia.jpg`, `juls.jpg`, `brain_buffet.png`) |
 | `assets/EC logo in blue with white.png`, `assets/eclogo.png` | The English Collective logos used by `class_test.py` (see "Brand theme") |
+| `assets/ai_icons/` | `trainer.svg` (muscle-guy trAIner icon), `claude.svg`, `chatgpt.svg`: icons for the personal trAIner links in `class_test.py` |
 | `mindmap_kyle.html` | Interactive markmap mind map of all Kyle class content — searchable, expandable |
 | `mindmap_kyle_network.html` | Alternative vis-network graph view of Kyle class content (not maintained since Jun 2026; new classes only go into `mindmap_kyle.html`) |
 | `static/mindmap_kyle.html` | Copy of `mindmap_kyle.html` served at `/app/static/mindmap_kyle.html` via Streamlit static serving |
@@ -169,6 +170,15 @@ If a section's content or delay values are changed again, regenerate both the mp
 **Class selector:** Within each tab, a single `st.selectbox("Select a class", ...)` whose options are the classes sorted newest → oldest by `date` field, each labelled `"YYYY-MM-DD · topic"`. Most recent has a 🆕 badge and is selected by default. (Replaced an earlier grid of two-per-row buttons, which got too tall as the class count grew.) The selected index lives in `st.session_state[sel_key]`; the widget has its own key `{sel_key}_select`, which is re-synced from `sel_key` before the widget renders (so the `?class=` deep link, which sets `sel_kyle` directly, still switches the selection), and an `on_change` callback copies the widget value back into `sel_key`.
 
 **Rendering:** `_render_teacher_tab(classes, sel_key)` handles the selector and delegates to `_render_class(cls)` for sections and tests.
+
+**Personal trAIner links:** `_render_class` shows a row under the date/topic line, before the divider, on every class and podcast episode. The Agility Accelerator has no row because it doesn't go through `_render_class`. The row is drawn by `_render_trainer_links(_trainer_message(cls))` as one `st.markdown(..., unsafe_allow_html=True)` block. It has the muscle-guy icon `assets/ai_icons/trainer.svg`, the label "Practise with your personal tr**AI**ner:" (1.3rem, with "AI" in brand red), and one link button per entry in `_TRAINER_LINKS`. Each button carries its icon from `assets/ai_icons/` and opens its chat URL plus the URL-encoded message: Claude `https://claude.ai/new?q=`, ChatGPT `https://chatgpt.com/?q=`. To add another AI, add a `(name, url, icon)` tuple and its svg. The row sets Poppins on its wrapper itself, because `_BRAND_CSS` only applies the font to specific elements and a bare `div`/`span` would fall back to Streamlit's default font. Icons go through `_media_src`, so they're served from jsDelivr on Render and must be committed. `chatgpt.svg` has its `prefers-color-scheme` style removed and a fixed black fill, because the buttons are always white.
+
+**trAIner message:** `_trainer_message(cls)` builds the prompt and keeps it under `_TRAINER_MAX_CHARS` (1500) characters of plain message; the URL-encoded link is longer.
+- It starts with "You are my English teacher…" and gives the class's title and teacher, its date, topic and section titles (numbering stripped). It ends with the instruction to quiz one Spanish sentence at a time and correct each mistake in one short line.
+- Teacher names come from `_TRAINER_TEACHERS`; Natural English has none, so only the title is used.
+- `_trainer_key_sentences(cls)` collects sentences per section from `content`, the `audio_blocks` items and `content_after`. Table rows come first, joined `Spanish = English`, with the header and separator rows skipped. Then come bold phrases and drill items that are full sentences: at least 3 words, ending in `.`, `?` or `!`.
+- `~~wrong forms~~` are dropped, and so is anything already contained in a table row.
+- Sentences are taken from each section in turn, so every topic gets some before the character limit cuts the list.
 
 **Test state:** Each test uses session state keys `{key}_sub` (submitted flag), `{key}_q{i}` (radio answer per question), `{key}_reset_pending` (cleared before widget renders to avoid widget-key conflict). Reset handler runs at the top of the script before any widgets render.
 
