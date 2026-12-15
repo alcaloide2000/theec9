@@ -327,7 +327,11 @@ def _trainer_message(cls):
             f"{who}, {cls['date']}: {cls['topic']}\n"
             f"Topics: {topics}\nKey sentences:\n")
     tail = ("\nQuiz me on this class one question at a time. Give me a sentence in Spanish, "
-            "wait for my English answer, then correct me and explain each mistake in one short line.")
+            "wait for my English answer, then correct me and explain each mistake in one short line.\n"
+            "Keep a list of my mistakes. After 10 questions, or when I say \"stop\", summarise them "
+            "and save them to your memory as \"My English mistakes (The English Collective)\", "
+            "adding to any earlier list. If you already remember mistakes of mine, "
+            "include some of them in the quiz.")
     body = ""
     for s in _trainer_key_sentences(cls):
         line = f"- {s}\n"
