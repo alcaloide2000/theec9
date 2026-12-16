@@ -148,6 +148,19 @@
             "cls": "kyle_20261201"
           }
         ]
+      },
+      {
+        "concept": "Staying in bed",
+        "es": "quedarse en la cama (a propósito)",
+        "icon": "🛌",
+        "verbs": [
+          {
+            "verb": "sleep in",
+            "meaning": "stay in bed longer on purpose (≠ oversleep, a problem)",
+            "example": "I don't have to work early tomorrow, I can sleep in.",
+            "cls": "kyle_20261215"
+          }
+        ]
       }
     ]
   },
@@ -160,6 +173,12 @@
         "icon": "🚶‍♂️➡️🏠",
         "note": "<b>into</b> = entering <b>with motion</b> · opposite: <b>out of</b>",
         "verbs": [
+          {
+            "verb": "go into",
+            "meaning": "enter, seen from outside (always movement)",
+            "example": "He's going into the office.",
+            "cls": "kyle_20261215"
+          },
           {
             "verb": "walk into",
             "meaning": "enter walking",
@@ -329,6 +348,19 @@
             "verb": "breathe out",
             "meaning": "let air out of your lungs (opposite: breathe in)",
             "example": "Breathe out slowly through your mouth."
+          }
+        ]
+      },
+      {
+        "concept": "Going out at night",
+        "es": "salir (con amigos)",
+        "icon": "🌙",
+        "verbs": [
+          {
+            "verb": "go out",
+            "meaning": "go out socially",
+            "example": "I'm going out with my friends on the weekend.",
+            "cls": "kyle_20261215"
           }
         ]
       },
@@ -751,6 +783,25 @@
             "cls": "kyle_20261208"
           }
         ]
+      },
+      {
+        "concept": "Approaching",
+        "es": "acercarse a",
+        "icon": "🚶",
+        "verbs": [
+          {
+            "verb": "go up to",
+            "meaning": "approach someone, often to ask them something",
+            "example": "I went up to the police officer to ask him a question.",
+            "cls": "kyle_20261215"
+          },
+          {
+            "verb": "walk up to",
+            "meaning": "approach someone on foot",
+            "example": "I walked up to the police officer.",
+            "cls": "kyle_20261215"
+          }
+        ]
       }
     ]
   },
@@ -780,6 +831,12 @@
             "meaning": "return to a place away from the person you are talking to (there)",
             "example": "Oh, I'm on the plane. I'm going back to Spain.",
             "cls": "kyle_20261203"
+          },
+          {
+            "verb": "drive back",
+            "meaning": "return by car",
+            "example": "We're going to have to drive back.",
+            "cls": "kyle_20261215"
           }
         ]
       },
@@ -801,6 +858,19 @@
   {
     "particle": "off",
     "concepts": [
+      {
+        "concept": "Exploding / ringing",
+        "es": "estallar, sonar (alarma)",
+        "icon": "⏰",
+        "verbs": [
+          {
+            "verb": "go off",
+            "meaning": "explode (a bomb) or ring (an alarm)",
+            "example": "My alarm clock went off at 6:00 a.m.",
+            "cls": "kyle_20261215"
+          }
+        ]
+      },
       {
         "concept": "Completing / clearing",
         "es": "liquidar, terminar de pagar",
@@ -969,6 +1039,97 @@
             "meaning": "mean (acronyms)",
             "example": "What does GOAT stand for? — The Greatest Of All Time.",
             "cls": "kyle_20261124"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "particle": "away",
+    "concepts": [
+      {
+        "concept": "Leaving / disappearing",
+        "es": "irse, desaparecer",
+        "icon": "💨",
+        "verbs": [
+          {
+            "verb": "go away",
+            "meaning": "leave, or disappear",
+            "example": "I had a toothache, but a few days later the pain just went away.",
+            "cls": "kyle_20261215"
+          },
+          {
+            "verb": "get away",
+            "meaning": "escape for a while, take a break",
+            "example": "Every now and then, I like to get away and forget the problems.",
+            "cls": "kyle_20261215"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "particle": "on",
+    "concepts": [
+      {
+        "concept": "Continuing",
+        "es": "seguir, continuar",
+        "icon": "▶️",
+        "verbs": [
+          {
+            "verb": "go on",
+            "meaning": "continue, not stop",
+            "example": "Go on. Tell us more. · The show must go on.",
+            "cls": "kyle_20261215"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "particle": "over",
+    "concepts": [
+      {
+        "concept": "Reviewing",
+        "es": "repasar",
+        "icon": "📝",
+        "verbs": [
+          {
+            "verb": "go over",
+            "meaning": "review",
+            "example": "I usually go over the classes on weekends.",
+            "cls": "kyle_20261215"
+          }
+        ]
+      },
+      {
+        "concept": "Recovering",
+        "es": "superar, recuperarse de",
+        "icon": "🩹",
+        "verbs": [
+          {
+            "verb": "get over",
+            "meaning": "recover from something, e.g. a loss",
+            "example": "I've gotten over you.",
+            "cls": "kyle_20261215"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "particle": "through",
+    "concepts": [
+      {
+        "concept": "Searching through",
+        "es": "repasar buscando algo, revisar",
+        "icon": "🔍",
+        "verbs": [
+          {
+            "verb": "go through",
+            "meaning": "look through something carefully to find something",
+            "example": "I'm going through the book trying to find a solution.",
+            "cls": "kyle_20261215"
           }
         ]
       }
