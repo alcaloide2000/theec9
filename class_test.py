@@ -270,7 +270,12 @@ def _scroll_to_anchor(text):
 
 _TRAINER_TEACHERS = {"kyle": "Kyle", "kyle_podcast": "Kyle", "julia": "Julia",
                      "juls": "Juls", "brain_buffet": "Giovanna"}
-_TRAINER_MAX_CHARS = 1500
+_TRAINER_MAX_CHARS = 1500         # message limit for a class without a warm-up
+_TRAINER_MAX_CHARS_WARMUP = 3000  # with one; its sentences always all go in, whatever the limit
+
+
+def _trainer_is_warmup(sec):
+    return "warm" in sec.get("title", "").lower()
 
 
 def _trainer_plain(text):
@@ -281,10 +286,10 @@ def _trainer_plain(text):
     return re.sub(r"\s+", " ", text).strip(" -·")
 
 
-def _trainer_key_sentences(cls):
+def _trainer_key_sentences(cls, sections=None):
     """Key sentences of a class, taken from each section in turn so every topic gets some."""
     per_section, seen = [], []
-    for sec in cls.get("sections", []):
+    for sec in cls.get("sections", []) if sections is None else sections:
         rows, phrases = [], []
         blocks = [sec.get("content", "")]
         for block in sec.get("audio_blocks", []):
@@ -323,22 +328,41 @@ def _trainer_message(cls):
     teacher = _TRAINER_TEACHERS.get(cls.get("teacher", "kyle"))
     who = f"{cls['title']} with {teacher}" if teacher and teacher not in cls["title"] else cls["title"]
     topics = "; ".join(re.sub(r"^\d+\.\s*", "", s["title"]) for s in cls.get("sections", []))
+    sections = cls.get("sections", [])
+    warm = _trainer_key_sentences(cls, [s for s in sections if _trainer_is_warmup(s)])
+    rest = _trainer_key_sentences(cls, [s for s in sections if not _trainer_is_warmup(s)])
+    rest = [s for s in rest if not any(s.lower() in w.lower() for w in warm)]
     head = ("You are my English teacher. Here is a class from The English Collective:\n"
             f"{who}, {cls['date']}: {cls['topic']}\n"
-            f"Topics: {topics}\nKey sentences:\n")
-    tail = ("\nQuiz me on this class one question at a time. Give me a sentence in Spanish, "
-            "wait for my English answer, then correct me and explain each mistake in one short line.\n"
-            "Keep a list of my mistakes. After 10 questions, or when I say \"stop\", summarise them "
-            "and save them to your memory as \"My English mistakes (The English Collective)\", "
-            "adding to any earlier list. If you already remember mistakes of mine, "
-            "include some of them in the quiz.")
-    body = ""
-    for s in _trainer_key_sentences(cls):
+            f"Topics: {topics}\n")
+    if warm:
+        head += "Warm-up sentences:\n" + "".join(f"- {s}\n" for s in warm)
+        plan = ("\nQuiz me on this class one question at a time. Start with ALL the warm-up "
+                "sentences, in order, one by one: give me the Spanish, wait for my English answer, "
+                "then correct me and explain each mistake in one short line. "
+                "After the warm-up, quiz me on the other {} the same way.\n"
+                "Keep a list of my mistakes. When the warm-up is finished, or when I say \"stop\", ")
+        limit = _TRAINER_MAX_CHARS_WARMUP
+    else:
+        head += "Key sentences:\n"
+        plan = ("\nQuiz me on this class one question at a time. Give me a sentence in Spanish, "
+                "wait for my English answer, then correct me and explain each mistake in one short line.\n"
+                "Keep a list of my mistakes. After 10 questions, or when I say \"stop\", ")
+        limit = _TRAINER_MAX_CHARS
+    tail = plan + ("summarise them and save them to your memory as "
+                   "\"My English mistakes (The English Collective)\", adding to any earlier list. "
+                   "If you already remember mistakes of mine, include some of them in the quiz.")
+    body = "Other key sentences:\n" if warm else ""
+    for s in rest:
         line = f"- {s}\n"
-        if len(head) + len(body) + len(line) + len(tail) > _TRAINER_MAX_CHARS:
+        if len(head) + len(body) + len(line) + len(tail) > limit:
             break
         body += line
-    return (head + body.rstrip("\n") + tail)[:_TRAINER_MAX_CHARS]
+    if warm:
+        has_rest = body.count("\n") > 1
+        body = body if has_rest else ""
+        tail = tail.replace("{}", "key sentences" if has_rest else "topics of the class")
+    return head + body.rstrip("\n") + tail
 
 
 _TRAINER_LINKS = [  # (name, chat URL that takes ?q=, icon in assets/ai_icons/)
