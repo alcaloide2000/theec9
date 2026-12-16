@@ -272,6 +272,9 @@ _TRAINER_TEACHERS = {"kyle": "Kyle", "kyle_podcast": "Kyle", "julia": "Julia",
                      "juls": "Juls", "brain_buffet": "Giovanna"}
 _TRAINER_MAX_CHARS = 1500         # message limit for a class without a warm-up
 _TRAINER_MAX_CHARS_WARMUP = 3000  # with one; its sentences always all go in, whatever the limit
+# ChatGPT tended to stop after each correction, so every reply must end with the next question.
+_TRAINER_KEEP_GOING = ("In the same reply as each correction, give me the next Spanish sentence "
+                       "straight away: never stop, pause or ask if I want to continue. ")
 
 
 def _trainer_is_warmup(sec):
@@ -339,15 +342,15 @@ def _trainer_message(cls):
         head += "Warm-up sentences:\n" + "".join(f"- {s}\n" for s in warm)
         plan = ("\nQuiz me on this class one question at a time. Start with ALL the warm-up "
                 "sentences, in order, one by one: give me the Spanish, wait for my English answer, "
-                "then correct me and explain each mistake in one short line. "
+                "then correct me and explain each mistake in one short line. " + _TRAINER_KEEP_GOING +
                 "After the warm-up, quiz me on the other {} the same way.\n"
-                "Keep a list of my mistakes. When the warm-up is finished, or when I say \"stop\", ")
+                "Keep a list of my mistakes. When the warm-up is finished (then carry on), or when I say \"stop\", ")
         limit = _TRAINER_MAX_CHARS_WARMUP
     else:
         head += "Key sentences:\n"
         plan = ("\nQuiz me on this class one question at a time. Give me a sentence in Spanish, "
-                "wait for my English answer, then correct me and explain each mistake in one short line.\n"
-                "Keep a list of my mistakes. After 10 questions, or when I say \"stop\", ")
+                "wait for my English answer, then correct me and explain each mistake in one short line. "
+                + _TRAINER_KEEP_GOING.rstrip() + "\nKeep a list of my mistakes. After 10 questions, or when I say \"stop\", ")
         limit = _TRAINER_MAX_CHARS
     tail = plan + ("summarise them and save them to your memory as "
                    "\"My English mistakes (The English Collective)\", adding to any earlier list. "
