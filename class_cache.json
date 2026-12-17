@@ -35878,5 +35878,401 @@
         ]
       }
     ]
+  },
+  {
+    "id": "juls_20261214",
+    "title": "English Time with Juls",
+    "date": "2026-12-14",
+    "topic": "Adjectives with the Prefixes Over- and Under-",
+    "teacher": "juls",
+    "sections": [
+      {
+        "title": "1. Discussion: End of the Year",
+        "expanded": false,
+        "content": "Juls opened with the end of 2026 (*it feels like a very fast year*) and the Christmas timetable: the Monday and Wednesday classes carry on as usual on the 21st, 23rd, 28th and 30th. There's no Friday class on Christmas Day or New Year's Day. Any changes will be posted in the announcements section of the platform. Her advice, as always: don't memorise, **repeat**: listen, repeat, ask, answer, out loud.\n\n**Useful vocabulary:**\n- **multitasking** → hacer varias cosas a la vez: *I'm listening while doing the dishes.*\n- **to suffer from** (not *of*) → sufrir de: *I'm suffering from **imposter syndrome**.* → el síndrome del impostor, feeling you don't really know what you're doing even when you're doing a good job.\n- **long story short** → en resumen.\n- **off the top of my head** → así de memoria, sin pensarlo mucho.\n- **a law firm** → un bufete de abogados.\n- **the bare minimum** → lo mínimo indispensable (*bare* = desnudo). *The minimum* alone sounds odd.\n- **to look put together** → ir bien arreglado, bien conjuntado (not necessarily formal): *I want to look put together for the meeting.*\n- **You learn something new every day.** → Nunca te acostarás sin saber una cosa más."
+      },
+      {
+        "title": "2. Adjectives with Over- and Under-",
+        "expanded": true,
+        "content": "English builds many everyday adjectives with the prefixes **under-** and **over-**, and the two versions are usually **antonyms**:\n\n- **under-** → below, **not enough** (escaso): Spanish *sub-* / *infra-*.\n- **over-** → **too much**, excessive: Spanish *sobre-*.\n\nDon't learn a long list by heart: pick a few, practise them in context, and add more little by little.\n\n| Under- | Over- | Spanish |\n|---|---|---|\n| **undervalued** | **overvalued** | infravalorado · sobrevalorado |\n| **underweight** | **overweight** | con bajo peso · con sobrepeso |\n| **understaffed** | **overstaffed** | falto de personal · con exceso de personal |\n| **undercooked** | **overcooked** | poco hecho / crudo · demasiado hecho |\n| **underdressed** | **overdressed** | vestido demasiado informal · demasiado arreglado |\n| **underage** | **of age** / an adult | menor de edad · mayor de edad |\n| **underestimated** | **overestimated** | subestimado · sobrestimado |\n| **underrated** | **overrated** | infravalorado · sobrevalorado (a place, a film, a restaurant…) |\n\n**Notes:**\n- **underdress / overdress** is the **verb**, with no *-ed*: *People **underdress** at the office nowadays.* · *I think I **overdressed**.* As an **adjective** or participle it takes **-ed**: *He was **underdressed** for the party.*\n- In class Juls said *underaged / overaged*; the usual forms are **underage** (menor de edad) and **of age** or **an adult** (mayor de edad).\n- **people** is countable: *There are **way too many** overweight people*, not *too much*.\n- Fun fact from class: Nauru, a tiny island country in Micronesia, has one of the highest obesity rates in the world."
+      },
+      {
+        "title": "3. Practice: Ask with Both Adjectives",
+        "expanded": false,
+        "content": "Ask the question with **both** adjectives, then answer with the one that fits. Say it out loud, then repeat it.\n\n| Question | Juls's answer |\n|---|---|\n| Do you feel **undervalued or overvalued** at work? | *I feel **overvalued** at work. I've always felt appreciated.* |\n| Are there more **overweight or underweight** people in America? | *There are more **overweight** people in America.* |\n| Are hospitals in Spain **understaffed or overstaffed**? | *Unfortunately, hospitals in Spain are **understaffed**.* |\n| Would you complain if they served you **undercooked** food at a restaurant? | *It depends on the food, but I think I **would complain**.* |\n| Do most people **underdress or overdress** at the office nowadays? | *I think nowadays most people **underdress** at the office.* |\n| Are most people in your family **underage or adults**? | *Most people in my family are **adults**. There are very few children.* |\n| What is the most **underestimated / underrated** city in Spain? | *Cuenca and León are very **underrated**.* |\n| What is the most **overrated** city in Spain? | *For me, Madrid and Barcelona are **overrated**.* |\n\n**Tip:** *nowadays* can go in the middle (*Do most people nowadays…*) or at the end of the question."
+      },
+      {
+        "title": "4. Vocabulary: How Do You Like Your Meat and Eggs?",
+        "expanded": false,
+        "content": "*Undercooked* describes a mistake; to order **meat**, use the cooking levels:\n\n| English | Spanish |\n|---|---|\n| **raw** | crudo (never touched the heat) |\n| **rare** | poco hecho (cooked just a little) |\n| **medium rare** / **medium** | al punto |\n| **well done** | muy hecho |\n\n- Careful: **rare** ≠ *raro* and ≠ **raw**.\n- *I like my steak **rare**.* · *Undercooked **chicken** or **salmon**? No way!*\n\nWith **eggs**, *How do you like your eggs?* asks about the **style**, not the level:\n- **fried** → fritos · **boiled** → cocidos · **scrambled** → revueltos\n- **poached** → escalfados (cooked in water, without the shell) · **steamed** → al vapor · **baked** → al horno"
+      }
+    ],
+    "tests": [
+      {
+        "title": "Test · Adjectives with Over- and Under-",
+        "key": "juls_dec14_t1",
+        "qs": [
+          {
+            "q": "What does the prefix *under-* usually express?",
+            "opts": [
+              "Something excessive",
+              "Something below or not enough",
+              "Something repeated",
+              "Something finished"
+            ],
+            "ans": "Something below or not enough"
+          },
+          {
+            "q": "Hospitals don't have enough doctors and nurses. They are…",
+            "opts": [
+              "overstaffed",
+              "understaffed",
+              "overrated",
+              "underdressed"
+            ],
+            "ans": "understaffed"
+          },
+          {
+            "q": "\"Infravalorado\" (at work) in English is…",
+            "opts": [
+              "overvalued",
+              "undervalued",
+              "overweight",
+              "underage"
+            ],
+            "ans": "undervalued"
+          },
+          {
+            "q": "A city that's better than people think is…",
+            "opts": [
+              "overrated",
+              "overestimated",
+              "underrated",
+              "overcooked"
+            ],
+            "ans": "underrated"
+          },
+          {
+            "q": "\"Menor de edad\" in English is…",
+            "opts": [
+              "underage",
+              "underweight",
+              "undervalued",
+              "underdressed"
+            ],
+            "ans": "underage"
+          },
+          {
+            "q": "Choose the correct sentence (verb):",
+            "opts": [
+              "People underdressed nowadays at the office.",
+              "People underdress at the office nowadays.",
+              "People are underdress at the office nowadays.",
+              "People underdressing at the office nowadays."
+            ],
+            "ans": "People underdress at the office nowadays."
+          },
+          {
+            "q": "Choose the correct sentence:",
+            "opts": [
+              "There are way too much overweight people in America.",
+              "There are way too many overweight people in America.",
+              "There is way too many overweight people in America.",
+              "There are way too more overweight people in America."
+            ],
+            "ans": "There are way too many overweight people in America."
+          },
+          {
+            "q": "Ask the question with both adjectives:",
+            "opts": [
+              "You feel undervalued or overvalued at work?",
+              "Do you feel undervalued or overvalued at work?",
+              "Are you feel undervalued or overvalued at work?",
+              "Do you feeling undervalued or overvalued at work?"
+            ],
+            "ans": "Do you feel undervalued or overvalued at work?"
+          }
+        ]
+      },
+      {
+        "title": "Test · Food & Useful Vocabulary",
+        "key": "juls_dec14_t2",
+        "qs": [
+          {
+            "q": "\"Poco hecho\" (a steak) is…",
+            "opts": [
+              "raw",
+              "rare",
+              "well done",
+              "medium"
+            ],
+            "ans": "rare"
+          },
+          {
+            "q": "\"Muy hecho\" (a steak) is…",
+            "opts": [
+              "well done",
+              "overdressed",
+              "rare",
+              "raw"
+            ],
+            "ans": "well done"
+          },
+          {
+            "q": "Meat that has never touched the heat is…",
+            "opts": [
+              "rare",
+              "raw",
+              "medium rare",
+              "poached"
+            ],
+            "ans": "raw"
+          },
+          {
+            "q": "\"Huevos escalfados\" in English are…",
+            "opts": [
+              "scrambled eggs",
+              "boiled eggs",
+              "poached eggs",
+              "fried eggs"
+            ],
+            "ans": "poached eggs"
+          },
+          {
+            "q": "\"Lo mínimo indispensable\" is…",
+            "opts": [
+              "the bare minimum",
+              "the naked minimum",
+              "the less minimum",
+              "the minimum bare"
+            ],
+            "ans": "the bare minimum"
+          },
+          {
+            "q": "Choose the correct sentence:",
+            "opts": [
+              "I'm suffering of imposter syndrome.",
+              "I'm suffering from imposter syndrome.",
+              "I'm suffering with imposter syndrome.",
+              "I suffer imposter syndrome of."
+            ],
+            "ans": "I'm suffering from imposter syndrome."
+          },
+          {
+            "q": "\"Ir bien arreglado, bien conjuntado\" is…",
+            "opts": [
+              "to look put together",
+              "to look put on",
+              "to look put up",
+              "to look together put"
+            ],
+            "ans": "to look put together"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "julia_20261216",
+    "title": "Essential English",
+    "date": "2026-12-16",
+    "topic": "Pronunciation: J vs. Y · Negative Why-Questions",
+    "teacher": "julia",
+    "sections": [
+      {
+        "title": "1. Discussion: Christmas Timetable & Crochet",
+        "expanded": false,
+        "content": "Julia gave the Christmas timetable: next week's Monday and Wednesday classes (the 21st and 23rd) go ahead as usual at 5 p.m.; there's no Friday class because it's Christmas Day. The 28th and 30th should be normal too, but the times may change a little. She reminded everyone that **language is circular, like a net**: the \"essential\" points are just the most frequent ones, and every conversation uses all of them.\n\nThen she showed the blanket she's crocheting, full of little strawberries.\n\n**Useful vocabulary:**\n- **crochet** → ganchillo · **a crochet hook** → aguja de ganchillo · **a needle** → aguja\n- **a blanket** → una manta\n- **yarn** → la lana como hilo/ovillo (cotton, wool…) · **a ball of yarn** → un ovillo\n- **wool** → la lana como material (from sheep)\n- **cozy** → acogedor · **soft** → suave\n- **skillful** → habilidoso: *You're a skillful woman.*\n- **I like manual things.** → Me gustan las manualidades."
+      },
+      {
+        "title": "2. Pronunciation: J vs. Y",
+        "expanded": true,
+        "content": "**J** and **Y** sound completely different in English, and one letter can change the whole meaning of a word.\n\n- **J** → a **strong**, powerful sound /dʒ/: *John, Julia, James, job, juice, jacket, jungle, January*. Spanish has no such sound; the closest is **CH**, not **Y**.\n- **Y** → a **soft** sound, almost a vowel: *yesterday, you, yarn, yawn, yolk, yell, yellow*. **U** at the start of a word often sounds the same: *use* = \"yuse\".\n- **G** before *e* is usually strong too: **gel**.\n- **J in the middle** of a word is just as strong: **subject, object, project**. *Project* is the hardest one for Spanish speakers, because Spanish says *proyecto*, softly.\n- Don't say *job* like in *Infojobs*: **job**, with power.\n\n### Minimal pairs\n| Strong J /dʒ/ | Soft Y | |\n|---|---|---|\n| **John** (name) | **yawn** → bostezo | *\"I was with yawn\"* means \"I was with a yawn\"! |\n| **jokes** → chistes | **yolks** → yemas de huevo | the **l** in *yolk* is silent |\n| **gel** → gel | **yell** → gritar (to shout, more American) | |\n| **Jell-O** / **jelly** → gelatina | **yellow** → amarillo | |\n| **juice** → zumo | **use** → usar | |\n\n**Tip:** link the **J** with a strong sound and the **Y** with a soft one, and pronounce the vowel of **yarn** without opening it too much."
+      },
+      {
+        "title": "3. Grammar: Negative Why-Questions",
+        "expanded": false,
+        "content": "Julia says a **negative sentence**; you ask **why**. Put **why** first, then the **negative auxiliary**, then the subject: *you don't* → **why don't you…?** The auxiliary stays negative, whatever it is.\n\n| Statement | Question |\n|---|---|\n| I don't like telling **jokes**. | **Why don't you** like telling jokes? |\n| I don't like eating **yolks**. | **Why don't you** like eating yolks? |\n| I'm not using **gel** on my hair. | **Why aren't you** using gel on your hair? |\n| She doesn't like to **yell**. | **Why doesn't she** like to yell? |\n| He isn't a big fan of **Jell-O**. | **Why isn't he** a big fan of Jell-O? |\n| Peter isn't a big fan of **yellow**. | **Why isn't Peter** a big fan of yellow? |\n| I never **use juice** to hydrate. | **Why don't you ever** use juice to hydrate? |\n| She can't find a **job** anywhere. | **Why can't she** find a job anywhere? |\n| I don't want to buy a **jacket** for the **jungle** in **January**. | **Why don't you** want to buy a jacket for the jungle in January? |\n| I don't know the **subject** and the **object** for the **project**. | **Why don't you** know the subject and the object for the project? |\n\n**never → ever:** the question already has a negative auxiliary (*don't*), and two negatives can't go together, so **never** becomes its positive form **ever**: *Why don't you **ever** use juice…?* (¿Por qué nunca…?)\n\nSongs are full of negative questions: *Don't You (Forget About Me)*, *Don't You Want Me*."
+      },
+      {
+        "title": "4. Vocabulary: Joke, Prank & Kidding",
+        "expanded": false,
+        "content": "- **a joke** → un chiste, something you **say**.\n- **a prank** / **a practical joke** → una broma que se **hace** (hiding someone's keys, pretending to fall, *una inocentada*). Prank videos were very popular in the early days of YouTube.\n- **to kid** → bromear: ***I'm kidding.*** → Estoy de broma.\n- **to be a (big) fan of** → ser (muy) fan de: *I'm not a big fan of beer.*\n- **to yell** = **to shout** → gritar (*yell* is more American).\n- **an anvil** → un yunque (not *yolk*!)."
+      }
+    ],
+    "tests": [
+      {
+        "title": "Test · J vs. Y Pronunciation",
+        "key": "julia_dec16_t1",
+        "qs": [
+          {
+            "q": "Which word starts with the strong /dʒ/ sound?",
+            "opts": [
+              "yesterday",
+              "yarn",
+              "juice",
+              "use"
+            ],
+            "ans": "juice"
+          },
+          {
+            "q": "Which word starts with the soft Y sound?",
+            "opts": [
+              "job",
+              "jacket",
+              "yolk",
+              "gel"
+            ],
+            "ans": "yolk"
+          },
+          {
+            "q": "\"Yema de huevo\" in English is…",
+            "opts": [
+              "joke",
+              "yolk",
+              "yawn",
+              "yell"
+            ],
+            "ans": "yolk"
+          },
+          {
+            "q": "\"Bostezo\" in English is…",
+            "opts": [
+              "yawn",
+              "yarn",
+              "John",
+              "jaw"
+            ],
+            "ans": "yawn"
+          },
+          {
+            "q": "\"Gelatina\" in English is…",
+            "opts": [
+              "yellow",
+              "Jell-O",
+              "gel",
+              "yell"
+            ],
+            "ans": "Jell-O"
+          },
+          {
+            "q": "Which Spanish sound is closest to the English J?",
+            "opts": [
+              "Y (as in *yo*)",
+              "CH (as in *chula*)",
+              "J (as in *jamón*)",
+              "LL (as in *lluvia*)"
+            ],
+            "ans": "CH (as in *chula*)"
+          },
+          {
+            "q": "How is the J in *project* pronounced?",
+            "opts": [
+              "Soft, like *proyecto*",
+              "Strong /dʒ/, like *job*",
+              "Silent",
+              "Like an H"
+            ],
+            "ans": "Strong /dʒ/, like *job*"
+          },
+          {
+            "q": "\"Lana\" in the sense of a ball of thread for crochet is…",
+            "opts": [
+              "wool",
+              "yarn",
+              "yawn",
+              "needle"
+            ],
+            "ans": "yarn"
+          }
+        ]
+      },
+      {
+        "title": "Test · Negative Why-Questions & Vocabulary",
+        "key": "julia_dec16_t2",
+        "qs": [
+          {
+            "q": "\"I don't like telling jokes.\" Ask why:",
+            "opts": [
+              "Why you don't like telling jokes?",
+              "Why don't you like telling jokes?",
+              "Why do you don't like telling jokes?",
+              "Why not you like telling jokes?"
+            ],
+            "ans": "Why don't you like telling jokes?"
+          },
+          {
+            "q": "\"She doesn't like to yell.\" Ask why:",
+            "opts": [
+              "Why she doesn't like to yell?",
+              "Why doesn't she like to yell?",
+              "Why don't she like to yell?",
+              "Why doesn't she likes to yell?"
+            ],
+            "ans": "Why doesn't she like to yell?"
+          },
+          {
+            "q": "\"I'm not using gel on my hair.\" Ask why:",
+            "opts": [
+              "Why aren't you using gel on your hair?",
+              "Why you aren't using gel on your hair?",
+              "Why don't you using gel on your hair?",
+              "Why isn't you using gel on your hair?"
+            ],
+            "ans": "Why aren't you using gel on your hair?"
+          },
+          {
+            "q": "\"I never use juice to hydrate.\" Ask why:",
+            "opts": [
+              "Why don't you never use juice to hydrate?",
+              "Why do you never use juice to hydrate?",
+              "Why don't you ever use juice to hydrate?",
+              "Why you never use juice to hydrate?"
+            ],
+            "ans": "Why don't you ever use juice to hydrate?"
+          },
+          {
+            "q": "\"She can't find a job anywhere.\" Ask why:",
+            "opts": [
+              "Why she can't find a job anywhere?",
+              "Why can't she find a job anywhere?",
+              "Why doesn't she can find a job anywhere?",
+              "Why can't find she a job anywhere?"
+            ],
+            "ans": "Why can't she find a job anywhere?"
+          },
+          {
+            "q": "\"Una broma que se hace\" (hiding someone's keys) is…",
+            "opts": [
+              "a joke",
+              "a prank",
+              "a kid",
+              "a yolk"
+            ],
+            "ans": "a prank"
+          },
+          {
+            "q": "\"Estoy de broma\" is…",
+            "opts": [
+              "I'm joking you.",
+              "I'm kidding.",
+              "I'm pranking.",
+              "I'm a joke."
+            ],
+            "ans": "I'm kidding."
+          },
+          {
+            "q": "\"To yell\" means…",
+            "opts": [
+              "to shout",
+              "to yawn",
+              "to sell",
+              "to laugh"
+            ],
+            "ans": "to shout"
+          }
+        ]
+      }
+    ]
   }
 ]
