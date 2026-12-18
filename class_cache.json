@@ -36960,5 +36960,132 @@
         ]
       }
     ]
+  },
+  {
+    "id": "natural_20261218",
+    "title": "Natural English",
+    "date": "2026-12-18",
+    "topic": "Natural Replies: Echo Questions / You What? / Oh, Yeah?",
+    "teacher": "natural",
+    "sections": [
+      {
+        "title": "1. Discussion: Learning English Like Playing the Piano",
+        "expanded": false,
+        "content": "The last class of the week (and almost the last of the year). **No Natural English class on Christmas Day** (Friday next week); Monday and Wednesday classes as usual.\n\nWhy learning only from a book is risky:\n- **Bad pronunciation habits**: we learn the spelling first and guess the sound, e.g. ~~science last year~~ → **since last year**. Spelling and pronunciation in English are very disconnected.\n- **Sounding artificial**: things used mainly when **speaking** are hard to learn from paper. You end up **excessively academic**.\n\nJulia's comparison: a child learning the **piano** plays from day one, before knowing chords or music theory, and learns **while playing**. English should be the same: speak from the first day, and the teacher **guides** you with the tools (grammar, vocabulary, expressions) you need.\n\nExample: a student says *It's your choice* → perfect, and a more natural option is **It's up to you**. Learning it in context makes it stick, instead of memorising five expressions at home.\n\n**Useful vocabulary:**\n- **as per usual** → como siempre\n- **business as usual** → todo sigue igual\n- **bad habits** → malos hábitos\n- **to develop an ear** → desarrollar el oído\n- **to get into character** → meterse en el personaje"
+      },
+      {
+        "title": "2. Echo Questions: Same Auxiliary, Same Subject",
+        "expanded": false,
+        "content": "Instead of a vague **Really?**, reply with the **auxiliary of the original sentence + the same subject**. It shows you're listening and asks for confirmation.\n\n⚠️ Not like question tags (*You are happy, **aren't** you?*), which use the opposite. Here: **positive → positive, negative → negative**.\n\n| They say | You reply |\n|---|---|\n| I play the piano. | **Do you?** |\n| I went to the park. | **Did you?** |\n| I've been to Japan. | **Have you?** |\n| I'm moving house. | **Are you?** |\n| She didn't call me. | **Didn't she?** |\n| Sorry, I can't drive. | **Can't you?** |\n| We were really tired. | **Were you?** |\n| No, he hasn't arrived yet. | **Hasn't he?** |\n| I'd never do that. | **Wouldn't you?** |\n| I've just booked a holiday. | **Have you?** |\n| She's been working abroad for years. | **Has she?** |\n| They haven't spoken in ages. | **Haven't they?** |\n| He was absolutely furious. | **Was he?** |\n| I've never tried sushi. | **Haven't you?** |\n| We're getting married next year. | **Are you?** |\n\n- **never** makes the sentence negative, so the reply is negative too: *I would never say that.* → **Wouldn't you?** · *I've never been to Italy.* → **Haven't you?**\n- **Intonation** adds meaning without words: a happy surprise, confusion, or irony (*I would never do that.* — *Wouldn't you?* = ¿Seguro?)."
+      },
+      {
+        "title": "3. Repeat the Key Word / You What?",
+        "expanded": false,
+        "content": "### Repeat the most important word, then ask\nPick up the word that **stands out** (a place, an amount, a name) and repeat it as a question. The second question is optional.\n\n| They say | You reply |\n|---|---|\n| I went to Iceland last summer. | **Iceland? Did you like it?** / **How was it?** |\n| I saw an elephant yesterday. | **An elephant? Where?** |\n| I met Brad Pitt last year. | **Brad Pitt? How was he?** |\n| I've been learning Korean. | **Korean? That's so cool.** |\n| We spent 500 pounds on dinner. | **500 pounds? Where?** |\n| I got up at 5:00 this morning. | **5:00? Why?** |\n| The president of Germany just called me. | **The president of Germany? Why?** |\n\n### You what? (¿Qué, qué?)\nFor an **action** you can't believe. It has no auxiliary, so it works with **any tense**.\n- *I've just quit my job.* → **You what?**\n- *I've accidentally called my mom's boss.* → **You what?**\n- *I have just lost 3,000 euros playing poker.* → **You what?**"
+      },
+      {
+        "title": "4. Auxiliary + Really? / Oh, Yeah?",
+        "expanded": false,
+        "content": "### Auxiliary + really\n*Really?* alone is basic, but **after the auxiliary** it adds emphasis and keeps the connection.\n\n| They say | You reply |\n|---|---|\n| I got completely lost. | **Did you really?** |\n| I met someone very interesting yesterday. | **Did you really?** |\n| I've decided to move to London. | **Have you really?** |\n| She has been offered a promotion. | **Has she really?** |\n| I want to sell my house. | **Do you really?** |\n| He spent 3 years in Thailand. | **Did he really?** |\n\n### Oh, yeah? (¿Ah, sí?)\nA surprised reaction, and you can combine it: *I've met the love of my life.* → **Oh, yeah? Did you really?**\n\n### Mix them: just react\n- *I went for a run this morning.* → **Did you?**\n- *I've never tried Indian food.* → **Haven't you?**\n- *I paid 300 euros for a pair of shoes.* → **300 euros? Why?**\n- *I just dyed my hair pink.* → **You what?**\n- *I met the king yesterday.* → **The king? Really?**\n- *I got engaged last week.* → **Oh, yeah? Congratulations!**\n- *I've been feeling a little bit down recently.* → **Have you? Oh, I'm sorry.**\n- *I deleted all of my documents yesterday.* → **You what?**\n- *I'm moving to Australia tomorrow.* → **Australia? Why?**\n- *I will tell him the truth.* → **Will you really?**\n- *I don't think I'll ever get married.* → **Don't you?**\n- *I can't stand people who are always late.* → **Can't you? Me neither.**\n\nThese only come up in conversation, so practise them out loud every once in a while: the more you say them, the more automatic they become."
+      }
+    ],
+    "tests": [
+      {
+        "title": "Test · Natural Replies",
+        "key": "natural_20261218_replies",
+        "qs": [
+          {
+            "q": "\"I play the piano.\" Natural echo reply:",
+            "opts": [
+              "Do you?",
+              "Don't you?",
+              "Are you?",
+              "Did you?"
+            ],
+            "ans": "Do you?"
+          },
+          {
+            "q": "\"She didn't call me.\" Natural echo reply:",
+            "opts": [
+              "Did she?",
+              "Didn't she?",
+              "Doesn't she?",
+              "Wasn't she?"
+            ],
+            "ans": "Didn't she?"
+          },
+          {
+            "q": "\"I've been to Japan.\" Natural echo reply:",
+            "opts": [
+              "Did you?",
+              "Haven't you?",
+              "Have you?",
+              "Are you?"
+            ],
+            "ans": "Have you?"
+          },
+          {
+            "q": "\"I would never do that.\" Natural echo reply:",
+            "opts": [
+              "Would you?",
+              "Wouldn't you?",
+              "Do you?",
+              "Never you?"
+            ],
+            "ans": "Wouldn't you?"
+          },
+          {
+            "q": "Why is the reply to \"I've never tried sushi\" negative (Haven't you?)?",
+            "opts": [
+              "Because never makes the sentence negative.",
+              "Because echo questions always use the opposite.",
+              "Because the sentence is in the past.",
+              "Because sushi is uncountable."
+            ],
+            "ans": "Because never makes the sentence negative."
+          },
+          {
+            "q": "\"I went to Iceland last summer.\" Repeat the key word:",
+            "opts": [
+              "Iceland? Did you like it?",
+              "Last summer? Did you go?",
+              "Went? Did you like it?",
+              "Did you went to Iceland?"
+            ],
+            "ans": "Iceland? Did you like it?"
+          },
+          {
+            "q": "\"I've just quit my job!\" You can't believe it. Natural reply:",
+            "opts": [
+              "You what?",
+              "What you?",
+              "You did what quit?",
+              "Have you not?"
+            ],
+            "ans": "You what?"
+          },
+          {
+            "q": "\"She has been offered a promotion.\" Auxiliary + really:",
+            "opts": [
+              "Has she really?",
+              "Did she really?",
+              "Really has she?",
+              "Is she really?"
+            ],
+            "ans": "Has she really?"
+          },
+          {
+            "q": "In English, \"¿Ah, sí?\" (surprised) is:",
+            "opts": [
+              "Oh, yeah?",
+              "Ah, yes?",
+              "Oh, so?",
+              "Ah, right yes?"
+            ],
+            "ans": "Oh, yeah?"
+          }
+        ]
+      }
+    ]
   }
 ]
